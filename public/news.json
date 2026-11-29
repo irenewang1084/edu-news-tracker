@@ -1,17 +1,55 @@
 {
-  "updated": "2026-11-28T08:38:35Z",
-  "count": 7,
-  "totalFetched": 165,
+  "updated": "2026-11-29T08:08:12Z",
+  "count": 5,
+  "totalFetched": 162,
   "articles": [
     {
       "id": 1,
-      "title": "UK study visa refusals hit highest rate in over a decade as withdrawals soar",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-study-visa-refusals-hit-highest-rate-in-over-a-decade-as-withdrawals-soar/",
-      "pubDate": "2026-11-26",
-      "summary": "The UK study visa refusal rate has reached 6.4%, the highest level in over ten years. Withdrawn applications during the peak recruitment quarter increased by more than 370% compared to the previous year.",
-      "insight": "The UK’s rising study visa refusal rate and surge in withdrawn applications may reflect tightening compliance scrutiny or shifting applicant preparedness, potentially dampening UK appeal—though it remains unclear whether this signals broader demand erosion or isolated administrative trends.  \nAdmissions teams should track real-time visa outcome data by source country, monitor peer institutions’ UK application volumes, and assess whether prospective students are expressing heightened concerns about UK visa complexity in counselling interactions or digital engagement metrics.",
+      "title": "US court strikes down rule that would have ended Duration of Status (D/S) for international students",
+      "source": "ICEF Monitor",
+      "color": "#1a3a5c",
+      "url": "https://monitor.icef.com/2026/11/breaking-news-us-court-strikes-down-rule-that-would-have-ended-duration-of-status-d-s-for-international-students/",
+      "pubDate": "2026-11-17",
+      "summary": "On 16 November 2026, a U.S. federal judge in the District of Massachusetts struck down the Department of Homeland Security’s final rule that would have eliminated the Duration of Status (D/S) policy for international students, exchange visitors, and foreign media representatives. The court ruled the regulation was “arbitrary and capricious” under the Administrative Procedure Act.",
+      "insight": "This ruling preserves the current D/S framework for F-1, J-1, and I visa holders, potentially sustaining enrolment stability for U.S. institutions—though its direct impact on global demand remains uncertain given broader geopolitical, economic, and reputational factors influencing student choices.  \nAdmissions teams should monitor U.S. DHS appeals activity, policy developments in other destination countries responding to this decision, and source-market sentiment shifts—particularly among Asian and Latin American prospects weighing U.S. visa predictability against alternatives like the UK’s Graduate Route or Australia’s post-study work reforms.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "USA"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 9,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 2,
+      "title": "International graduates hit with $1,000 surcharge to stay and work in Australia",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/international-graduates-hit-with-1-000-surcharge-to-stay-and-work-in-australia-5150169.html",
+      "pubDate": "2026-11-29",
+      "summary": "International students applying from within Australia for their first student visa or for a post-study work visa must now pay an additional A$1,500 (US$1,000) fee. This surcharge applies specifically to onshore applicants seeking either of those two visa types.",
+      "insight": "This A$1,500 onshore surcharge for student and post-study work visas may dampen Australia’s competitiveness in key Asian and Indian markets, particularly among cost-sensitive students weighing post-graduation pathways—though actual demand shifts depend on broader economic conditions and alternative destination policies.  \nAdmissions teams should track application volume trends from high-intent Australian feeder countries over the next 6–12 months, while reviewing how their institution’s career support, visa guidance, and regional scholarship offerings align with evolving affordability and settlement expectations.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "Australia"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 9,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 3,
+      "title": "UK student visa refusals hit decade high",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/uk-student-visa-refusals-hit-decade-high-5149644.html",
+      "pubDate": "2026-11-29",
+      "summary": "The UK’s student visa refusal rate has reached its highest level in over ten years. During the peak recruitment period, the number of withdrawn student visa applications increased by more than four times.",
+      "insight": "The UK’s record-high student visa refusal rate—especially amid surging application withdrawals—may reflect tightening compliance scrutiny or shifting applicant preparedness, potentially dampening UK appeal for risk-averse students from key markets like India and Nigeria, though demand resilience in other regions remains uncertain.  \nAdmissions teams should track real-time visa outcome data by nationality and institution type, review pre-application support efficacy, and assess whether rising UK refusals correlate with increased inquiries or applications to their own institutions—particularly from overlapping source markets.",
       "impact": "Low",
       "sources": [],
       "dests": [
@@ -23,121 +61,42 @@
       "insightSource": "qwen"
     },
     {
-      "id": 2,
-      "title": "Canada plans 2027 pilot to speed up study-permit processing",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/canada-plans-2027-pilot-to-speed-up-study-permit-processing/",
-      "pubDate": "2026-11-27",
-      "summary": "Canada is developing a pilot program set to launch in 2027 that will involve a select group of designated learning institutions (DLIs) to improve study-permit processing times and reduce avoidable refusals. The initiative aims to streamline the application process for international students through collaboration with these institutions.",
-      "insight": "Canada’s 2027 pilot to accelerate study-permit processing and reduce refusals may modestly improve its competitiveness for international students, particularly from markets sensitive to visa delays or uncertainty—though actual demand shifts will depend on implementation fidelity and concurrent policy changes elsewhere.  \nAdmissions teams should track Canada’s pilot rollout timing, participating DLIs, and early outcome metrics (e.g., processing time reductions, refusal rate trends), while benchmarking against their own visa processing stability and student support infrastructure.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "Canada"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 3,
-      "title": "Australian universities cut jobs as international student numbers decline",
+      "id": 4,
+      "title": "Japan looks to Bangladesh, Nepal for farmhands as Vietnamese recruiters struggle to fill jobs",
       "source": "VnExpress (EN)",
       "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/australian-universities-cut-jobs-as-international-student-numbers-decline-5149898.html",
-      "pubDate": "2026-11-28",
-      "summary": "Major Australian universities, including the University of Melbourne, are cutting hundreds of jobs due to mounting financial deficits caused by a decline in international student numbers. The job cuts are part of cost-reduction measures implemented in response to the revenue shortfall.",
-      "insight": "This news signals potential shifts in global student mobility, as Australia’s financial strain from falling international enrolments may prompt tighter visa policies or reduced marketing—though it’s unclear if this reflects broader demand erosion or country-specific factors like post-pandemic recovery delays.  \nAdmissions teams should monitor Australian policy updates, competitor enrolment trends, and source-market sentiment surveys—noting that regional recruitment strategies may need rebalancing if students perceive diminished value or opportunity there.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "Australia"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 4,
-      "title": "Number of Hong Kong students in US down 27% over past 10 years",
-      "source": "SCMP (Education)",
-      "color": "#7b241c",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3374698/number-hong-kong-students-us-down-27-over-past-10-years",
-      "pubDate": "2026-11-17",
-      "summary": "The number of international students from Hong Kong studying in the United States has declined by nearly 27 percent over the past decade. In the most recent school year, however, there was a slight 0.5 percent year-on-year increase, driven primarily by a 4.1 percent rise in undergraduate enrollment.",
-      "insight": "The 27% decade-long decline in Hong Kong students in the US likely reflects shifting geopolitical perceptions, tightened visa scrutiny, and growing competition from other English-speaking destinations—but causality remains complex and may also involve demographic and economic factors.  \nAdmissions teams should monitor Hong Kong-specific application trends, visa processing times, and sentiment shifts via local education fairs and agent feedback, while assessing whether recent modest US undergraduate growth signals a potential inflection point worth targeted outreach.",
-      "impact": "Low",
+      "url": "https://e.vnexpress.net/news/news/japan-looks-to-bangladesh-nepal-for-farmhands-as-vietnamese-recruiters-struggle-to-fill-jobs-5148042.html",
+      "pubDate": "2026-11-26",
+      "summary": "Japan is seeking farmworkers from Bangladesh and Nepal to address labor shortages on its aging farms. This shift follows a slowdown in the supply of workers from Vietnam and the Philippines.",
+      "insight": "Japan’s pivot toward Bangladesh and Nepal for agricultural labor may indirectly signal shifting migration perceptions in these countries, potentially influencing student aspirations toward work-integrated study pathways—but direct impacts on tertiary enrolment demand remain speculative and context-dependent.  \nAdmissions teams should monitor evolving bilateral agreements, vocational education promotion in Bangladesh and Nepal, and any resulting upticks in interest for agri-science or applied programs, while avoiding premature assumptions about enrollment shifts.",
+      "impact": "High",
       "sources": [
-        "China"
+        "Southeast Asia",
+        "South Asia"
       ],
-      "dests": [
-        "USA"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 5,
-      "title": "Fundação Estudar promove evento gratuito sobre universidades britânicas",
-      "source": "Folha de S.Paulo",
-      "color": "#154360",
-      "url": "https://redir.folha.com.br/redir/online/educacao/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/fundacao-estudar-promove-evento-gratuito-sobre-universidades-britanicas.shtml",
-      "pubDate": "2026-11-27",
-      "summary": "The Estudar Foundation is hosting a free online event called “Study in the UK Day” on Saturday, 28 November 2026, aimed at Brazilian students interested in studying in the United Kingdom. The event will feature representatives from British universities and international education organizations and will cover information about institutions and financing opportunities.",
-      "insight": "This news signals growing interest among Brazilian students in UK higher education, potentially reflecting broader regional shifts toward English-speaking destinations amid evolving visa policies and financing concerns—though it remains unclear whether this represents a sustained trend or short-term outreach momentum.  \nAdmissions teams should monitor Brazilian application volumes and scholarship uptake over the next 12–18 months, while assessing whether similar foundation-led events emerge in China or other Latin American countries to inform targeted engagement strategies.",
-      "impact": "Low",
-      "sources": [
-        "China",
-        "Latin America"
-      ],
-      "dests": [
-        "UK"
-      ],
-      "translated": true,
-      "origLang": "pt",
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 6,
-      "title": "UK TNE expands amid Uzbekistan’s higher education boom",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-tne-expands-amid-uzbekistans-higher-education-boom/",
-      "pubDate": "2026-11-25",
-      "summary": "The number of higher education students in Uzbekistan has increased nearly six-fold since 2015, coinciding with rapid expansion of UK transnational education (TNE) provision in the country. A key challenge for UK TNE is now maintaining academic standards within Uzbekistan’s locally embedded and increasingly diverse higher education system.",
-      "insight": "Uzbekistan’s higher education expansion and UK TNE growth suggest rising domestic capacity may gradually temper outbound student demand, though it remains uncertain whether this will significantly reduce enrolment interest in Western universities over the medium term.  \nAdmissions teams should monitor Uzbek student application trends, scholarship uptake, and partnerships with local institutions—particularly those offering UK-accredited programmes—as potential indicators of shifting preferences or competitive pressure.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
+      "dests": [],
       "translated": false,
       "origLang": null,
       "relevanceScore": 6,
       "insightSource": "qwen"
     },
     {
-      "id": 7,
-      "title": "Nepal’s new rules could push responsible education agencies out of business",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/nepals-new-rules-could-push-responsible-education-agencies-out-of-business/",
-      "pubDate": "2026-11-26",
-      "summary": "Nepal has introduced new regulations requiring education agencies to deposit NPR 2.5 million, a requirement that could force smaller, responsible agencies out of business. Additionally, new ownership rules restrict universities with stakes in local education agencies, potentially affecting their operations and leaving students more dependent on unregistered advisers.",
-      "insight": "Nepal’s new agency regulations may gradually reduce the number of trusted, compliant pathways for students to access overseas education, potentially dampening short-term application volumes or shifting demand toward institutions with direct recruitment infrastructure in Nepal.  \nAdmissions teams should monitor Nepali student application trends over the next 1–2 intake cycles and assess whether partner agencies report increased operational friction, while reviewing their local engagement models to ensure resilience against regulatory fragmentation.",
+      "id": 5,
+      "title": "Campus France recebe inscrições para brasileiros estudarem na França em 2027",
+      "source": "Folha de S.Paulo",
+      "color": "#154360",
+      "url": "https://redir.folha.com.br/redir/online/educacao/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/campus-france-recebe-inscricoes-para-brasileiros-estudarem-na-franca-em-2027.shtml",
+      "pubDate": "2026-11-18",
+      "summary": "Campus France is currently accepting applications from Brazilian students who wish to pursue undergraduate or master’s degree programs in France starting in 2027. The announcement was published on November 18, 2026, at 6:00 a.m.",
+      "insight": "This news signals potential shifts in Brazilian student preferences toward European destinations, possibly reflecting evolving perceptions of affordability, post-study work opportunities, or geopolitical factors—though it remains unclear whether this represents a structural trend or short-term response to specific policy changes in France or competing countries.  \nAdmissions teams should monitor Brazilian application volumes and enrolment trends over the next 12–18 months, particularly for undergraduate and master’s programs, while reviewing their value propositions on cost, career outcomes, and visa stability relative to France’s updated offerings.",
       "impact": "Low",
       "sources": [
-        "South Asia"
+        "China",
+        "Latin America"
       ],
       "dests": [],
-      "translated": false,
-      "origLang": null,
+      "translated": true,
+      "origLang": "pt",
       "relevanceScore": 6,
       "insightSource": "qwen"
     }
