@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-30T09:16:50Z",
-  "count": 8,
-  "totalFetched": 158,
+  "updated": "2026-12-01T16:51:47Z",
+  "count": 6,
+  "totalFetched": 155,
   "articles": [
     {
       "id": 1,
-      "title": "UK study visa refusals hit highest rate in over a decade as withdrawals soar",
+      "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
       "source": "The PIE News",
       "color": "#7b341e",
-      "url": "https://thepienews.com/uk-study-visa-refusals-hit-highest-rate-in-over-a-decade-as-withdrawals-soar/",
-      "pubDate": "2026-11-26",
-      "summary": "The UK study visa refusal rate has reached 6.4%, the highest level in over ten years. Withdrawn applications during the peak recruitment quarter increased by more than 370% compared to the previous year.",
-      "insight": "The UK’s rising study visa refusal rate and surge in withdrawn applications may reflect tightening compliance scrutiny or shifting applicant preparedness, potentially dampening UK appeal—though it remains unclear whether this signals broader demand erosion or isolated administrative trends.  \nAdmissions teams should track real-time visa outcome data by source country, monitor peer institutions’ UK application volumes, and assess whether prospective students are expressing heightened concerns about UK visa complexity in counselling interactions or digital engagement metrics.",
-      "impact": "Low",
+      "url": "https://thepienews.com/reform-uk-pledges-to-scrap-graduate-route-scam-if-elected/",
+      "pubDate": "2026-11-30",
+      "summary": "Reform UK has pledged to abolish the Graduate Route visa if elected to government. The party proposes replacing it with a policy requiring international students to secure a qualifying job within 30 days of completing their studies.",
+      "insight": "This proposal signals potential tightening of post-study work rights in the UK, which could dampen appeal for international students prioritising career pathways—though its impact depends on electoral outcome, policy implementation, and how competing destinations position their own graduate employment offers.  \nAdmissions teams should track Reform UK’s polling momentum, cross-border student sentiment shifts via surveys or agent feedback, and comparative visa updates from Australia, Canada, and Ireland to assess relative attractiveness and refine messaging around post-study opportunities.",
+      "impact": "Medium",
       "sources": [],
       "dests": [
         "UK"
@@ -24,27 +24,82 @@
     },
     {
       "id": 2,
-      "title": "Australia bất ngờ áp phụ phí 1.500 AUD với visa du học",
-      "source": "VnExpress (Giáo dục)",
-      "color": "#b94500",
-      "url": "https://vnexpress.net/australia-bat-ngo-ap-phu-phi-1-500-aud-voi-visa-du-hoc-5149824.html",
-      "pubDate": "2026-11-29",
-      "summary": "Australia has introduced a new A$1,500 fee for international students applying for a student visa from within Australia or for a temporary graduate visa after completing their studies. This fee applies specifically to first-time applicants of these two visa types.",
-      "insight": "This A$1,500 visa fee increase for onshore student and post-study work visa applicants may dampen Australia’s competitiveness in Southeast Asia, particularly among cost-sensitive students weighing value against rising total study costs—though its impact on overall demand remains uncertain pending broader economic and policy trends.  \nAdmissions teams should track regional sentiment shifts via agent feedback and application data, especially from Vietnam, Indonesia, and the Philippines, while reviewing comparative cost-of-education messaging against UK, US, and NZ alternatives to ensure transparent, timely guidance for prospective applicants.",
+      "title": "UK’s financial threshold rises again for international students",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/uk-becomes-less-affordable-for-students/",
+      "pubDate": "2026-11-30",
+      "summary": "The UK has increased the financial threshold that international students must meet to satisfy study visa maintenance requirements. This change takes effect immediately and adds to existing policy barriers affecting international student recruitment.",
+      "insight": "The UK’s higher financial threshold may dampen demand from cost-sensitive international student cohorts, particularly in emerging markets, though its full impact depends on concurrent factors like exchange rates, scholarship availability, and perceptions of post-study work value.  \nAdmissions teams should track application trends from key UK feeder countries, review competitor messaging around affordability and support, and assess whether their own financial guidance and funding options need updating to address heightened cost concerns.",
       "impact": "Low",
-      "sources": [
-        "Southeast Asia"
-      ],
+      "sources": [],
       "dests": [
-        "Australia"
+        "UK"
       ],
-      "translated": true,
-      "origLang": "vi",
+      "translated": false,
+      "origLang": null,
       "relevanceScore": 9,
       "insightSource": "qwen"
     },
     {
       "id": 3,
+      "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/australia-adds-aud-1500-onshore-charge-for-student-visa-applicants/",
+      "pubDate": "2026-11-30",
+      "summary": "Australia has introduced a new AUD $1,500 onshore charge for student visa applicants, raising the total cost of a standard onshore student visa application to $4,000. The Group of Eight and Universities Australia have publicly condemned the unexpected fee increase.",
+      "insight": "This fee hike signals potential downward pressure on Australia’s competitiveness for mid-tier international students, particularly from cost-sensitive markets like India and Nigeria, though demand resilience among high-income or education-focused cohorts remains uncertain amid broader global mobility trends.  \nAdmissions teams should track application volume shifts across Australian universities over the next 6–12 months, while reviewing their own pricing, scholarship offerings, and messaging to ensure value propositions remain compelling relative to peer destinations with stable or lower visa costs.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "Australia"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 9,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 4,
+      "title": "Foreign tech experts can work in Vietnam without a permit starting Dec 5",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/foreign-tech-experts-can-work-in-vietnam-without-a-permit-starting-dec-5-5150749.html",
+      "pubDate": "2026-12-01",
+      "summary": "Vietnam’s new regulations for foreign workers, effective December 5, exempt AI talent and strategic technology experts from requiring work permits. The rules also introduce stricter controls on short-term work assignments.",
+      "insight": "This policy signals Vietnam’s intensified focus on retaining high-skill tech talent domestically, which may gradually influence outbound student decisions—particularly among Southeast Asian students weighing post-study work opportunities in Western countries versus emerging pathways at home. Causality remains unclear, but it reflects broader regional shifts in talent mobility incentives.  \nAdmissions teams should monitor Vietnamese and wider Southeast Asian student application trends for AI/computer science programs over the next 12–18 months, alongside local media sentiment about domestic tech career prospects and comparative visa ease in destination countries.",
+      "impact": "Low",
+      "sources": [
+        "Southeast Asia"
+      ],
+      "dests": [],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 5,
+      "title": "Thủ tướng Vanuatu: Đưa sinh viên đến Việt Nam học Y như 'ánh sáng cuối đường hầm'",
+      "source": "VnExpress (Giáo dục)",
+      "color": "#b94500",
+      "url": "https://vnexpress.net/thu-tuong-vanuatu-dua-sinh-vien-den-viet-nam-hoc-y-nhu-anh-sang-cuoi-duong-ham-5151155.html",
+      "pubDate": "2026-12-01",
+      "summary": "The Prime Minister of Vanuatu stated that the island nation faces a shortage of healthcare personnel. He described sending students to Vietnam on scholarships to study medicine as “light at the end of the tunnel,” noting they have guaranteed career pathways upon returning home.",
+      "insight": "Vanuatu’s partnership with Vietnam to train medical students signals growing regional prioritisation of affordable, outcome-linked health education—potentially reshaping demand for Western degrees among Pacific Island students, though direct impact on US/UK/AU/NZ enrolments remains uncertain without evidence of shifting preferences or policy spillover.  \nAdmissions teams should monitor Vanuatu’s scholarship outcomes and any follow-up MOUs with other ASEAN or Pacific nations, while reviewing whether their own health programmes offer comparable career guarantees, clinical pathways, or cost advantages to remain competitive in this evolving niche.",
+      "impact": "Low",
+      "sources": [
+        "Southeast Asia"
+      ],
+      "dests": [],
+      "translated": true,
+      "origLang": "vi",
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 6,
       "title": "Canada plans 2027 pilot to speed up study-permit processing",
       "source": "The PIE News",
       "color": "#7b341e",
@@ -59,106 +114,6 @@
       ],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 4,
-      "title": "Australian universities cut jobs as international student numbers decline",
-      "source": "VnExpress (EN)",
-      "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/australian-universities-cut-jobs-as-international-student-numbers-decline-5149898.html",
-      "pubDate": "2026-11-28",
-      "summary": "Major Australian universities, including the University of Melbourne, are cutting hundreds of jobs due to mounting financial deficits caused by a decline in international student numbers. The job cuts are part of cost-reduction measures implemented in response to the revenue shortfall.",
-      "insight": "This news signals potential shifts in global student mobility, as Australia’s financial strain from falling international enrolments may prompt tighter visa policies or reduced marketing investment—though it doesn’t directly indicate weakening demand, as regional factors like post-study work rights and geopolitical perceptions remain key drivers.  \nAdmissions teams should monitor Australian policy updates, competitor responses in shared source markets (e.g., India, China), and student sentiment surveys—noting that perceived instability could heighten scrutiny of alternative destinations, including their own institutions’ value propositions and support offerings.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "Australia"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 5,
-      "title": "Number of Hong Kong students in US down 27% over past 10 years",
-      "source": "SCMP (Education)",
-      "color": "#7b241c",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3374698/number-hong-kong-students-us-down-27-over-past-10-years",
-      "pubDate": "2026-11-17",
-      "summary": "The number of international students from Hong Kong studying in the United States has declined by nearly 27 percent over the past decade. In the most recent school year, however, there was a slight 0.5 percent year-on-year increase, driven primarily by a 4.1 percent rise in undergraduate enrollment.",
-      "insight": "The 27% decade-long decline in Hong Kong students in the US likely reflects shifting geopolitical perceptions, tightened visa scrutiny, and growing competition from other English-speaking destinations—but causality remains complex and may also involve demographic and economic factors.  \nAdmissions teams should monitor Hong Kong-specific enrollment trends across all target countries, track policy changes affecting student mobility (e.g., UK’s BN(O) pathway, Australia’s post-study work extensions), and assess whether recent US undergraduate growth signals a potential niche opportunity worth targeted outreach.",
-      "impact": "Low",
-      "sources": [
-        "China"
-      ],
-      "dests": [
-        "USA"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 6,
-      "title": "UK TNE expands amid Uzbekistan’s higher education boom",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-tne-expands-amid-uzbekistans-higher-education-boom/",
-      "pubDate": "2026-11-25",
-      "summary": "The number of higher education students in Uzbekistan has increased nearly six-fold since 2015, coinciding with rapid expansion of UK transnational education (TNE) provision in the country. A key challenge for UK TNE is now maintaining academic standards within Uzbekistan’s locally embedded and increasingly diverse higher education system.",
-      "insight": "Uzbekistan’s higher education expansion and UK TNE growth suggest rising domestic capacity may gradually temper outbound student demand, though it remains uncertain whether this will significantly reduce enrolment interest in Western universities over the medium term.  \nAdmissions teams should monitor Uzbek student application trends, scholarship uptake, and partnerships with local institutions—particularly those offering dual or articulation pathways—as early indicators of shifting preferences amid evolving domestic higher education options.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 6,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 7,
-      "title": "Nepal’s new rules could push responsible education agencies out of business",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/nepals-new-rules-could-push-responsible-education-agencies-out-of-business/",
-      "pubDate": "2026-11-26",
-      "summary": "Nepal has introduced new regulations requiring education agencies to deposit NPR 2.5 million, a requirement that could force smaller, responsible agencies out of business. Additionally, new ownership rules restrict universities with stakes in local education agencies, potentially affecting their operations and leaving students more dependent on unregistered advisers.",
-      "insight": "Nepal’s new agency regulations may indirectly affect international student flows by disrupting trusted pathways for South Asian students, potentially reducing application volumes or shifting demand toward institutions with stronger direct recruitment ties in Nepal.  \nAdmissions teams should monitor Nepali student application trends and agent partnerships over the next 6–12 months, and consider reinforcing direct engagement with schools and universities to mitigate potential gaps from agency consolidation or closures.",
-      "impact": "Low",
-      "sources": [
-        "South Asia"
-      ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 6,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 8,
-      "title": "Fundação Estudar promove evento gratuito sobre universidades britânicas",
-      "source": "Folha de S.Paulo",
-      "color": "#154360",
-      "url": "https://redir.folha.com.br/redir/online/educacao/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/fundacao-estudar-promove-evento-gratuito-sobre-universidades-britanicas.shtml",
-      "pubDate": "2026-11-27",
-      "summary": "The Estudar Foundation is hosting a free online event called “Study in the UK Day” on Saturday, 28 November 2026, aimed at Brazilian students interested in studying in the United Kingdom. The event will feature representatives from British universities and international education organizations and will cover information about institutions and financing opportunities.",
-      "insight": "This news signals growing interest among Brazilian students in UK higher education, potentially reflecting broader regional shifts in destination preferences amid evolving global mobility trends—though it remains unclear whether this reflects a sustained demand shift or short-term event-driven engagement.  \nAdmissions teams should monitor Brazilian application volumes and scholarship uptake for UK institutions over the next 12–18 months, while reviewing their own outreach timing, financing messaging, and partnerships with local foundations like Estudar to ensure competitive visibility in this high-potential market.",
-      "impact": "Low",
-      "sources": [
-        "China",
-        "Latin America"
-      ],
-      "dests": [
-        "UK"
-      ],
-      "translated": true,
-      "origLang": "pt",
       "relevanceScore": 6,
       "insightSource": "qwen"
     }
