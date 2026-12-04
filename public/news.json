@@ -1,144 +1,124 @@
 {
-  "updated": "2026-12-02T22:16:57Z",
-  "count": 7,
-  "totalFetched": 156,
+  "updated": "2026-12-04T01:34:41Z",
+  "count": 6,
+  "totalFetched": 159,
   "articles": [
     {
       "id": 1,
-      "title": "International graduates hit with $1,000 surcharge to stay and work in Australia",
-      "source": "VnExpress (EN)",
-      "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/international-graduates-hit-with-1-000-surcharge-to-stay-and-work-in-australia-5150169.html",
-      "pubDate": "2026-11-29",
-      "summary": "International students applying from within Australia for their first student visa or for a post-study work visa must now pay an additional A$1,500 (US$1,000) fee. This surcharge applies specifically to onshore applicants seeking either of those two visa types.",
-      "insight": "This A$1,500 onshore surcharge for student and post-study work visas may dampen Australia’s competitiveness in key Asian and Indian markets, particularly among cost-sensitive students weighing post-graduation pathways—though actual demand shifts depend on broader economic conditions and alternative destination policies.  \nAdmissions teams should track application volume trends from high-intent Australian feeder countries over the next 6–12 months, while reviewing how their institution’s career support, visa guidance, and regional scholarship offerings align with evolving affordability and settlement expectations.",
+      "title": "UK unis facing £1bn income gap as international recruitment drops",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/uk-unis-facing-1bn-income-gap-as-international-recruitment-drops/",
+      "pubDate": "2026-12-03",
+      "summary": "International student recruitment in UK universities has fallen by 15% year on year, according to the Office for Students (OfS). This decline is expected to create a £1 billion income shortfall for the higher education sector.",
+      "insight": "The 15% drop in UK international enrolments—driven by tighter visa rules, rising costs, and shifting perceptions—may signal softening demand in overlapping source markets, though it doesn’t automatically imply parallel declines elsewhere due to differing policy, pricing, and reputational contexts.  \nAdmissions teams should track real-time application trends from key regions like India and Nigeria, benchmark competitor fee structures and post-study work offers, and assess whether UK’s challenges are amplifying interest in alternative destinations like Australia or Canada.",
       "impact": "Low",
       "sources": [],
       "dests": [
-        "Australia"
+        "UK"
       ],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 9,
+      "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
       "id": 2,
-      "title": "Fundação Estudar promove evento gratuito sobre universidades britânicas",
-      "source": "Folha de S.Paulo",
-      "color": "#154360",
-      "url": "https://redir.folha.com.br/redir/online/educacao/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/fundacao-estudar-promove-evento-gratuito-sobre-universidades-britanicas.shtml",
-      "pubDate": "2026-11-27",
-      "summary": "The Estudar Foundation is hosting a free online event called “Study in the UK Day” on Saturday, 28 November 2026, aimed at Brazilian students interested in studying in the United Kingdom. The event will feature representatives from British universities and international education organizations and will cover information about institutions and financing opportunities.",
-      "insight": "This news signals growing interest among Brazilian students in UK higher education, potentially reflecting broader regional shifts in destination preferences amid evolving global mobility trends—though it remains unclear whether this reflects a sustained demand shift or short-term event-driven engagement.  \nAdmissions teams should monitor Brazilian application volumes and scholarship uptake for UK institutions over the next 12–18 months, while reviewing their own outreach timing, financing messaging, and partnerships with local foundations like Estudar to ensure competitive visibility in this high-potential market.",
+      "title": "US Senate votes 46–52 against taking up bid to overturn fixed-stay student visa rule: Why Indian F-1 students remain protected by a court order for now",
+      "source": "Times of India (Edu)",
+      "color": "#d4820a",
+      "url": "https://timesofindia.indiatimes.com/education/news/us-senate-votes-4652-against-taking-up-bid-to-overturn-fixed-stay-student-visa-rule-why-indian-f-1-students-remain-protected-by-a-court-order-for-now/articleshow/136413725.cms",
+      "pubDate": "2026-12-03",
+      "summary": "The US Senate voted 46–52 against advancing a resolution to overturn the Department of Homeland Security’s proposed fixed-stay rule for international students and exchange visitors. A federal court vacated that rule on November 16, leaving the existing Duration of Status framework in place, which allows eligible F-1 students—including Indians—to remain in the US while pursuing their authorized academic programs and maintaining valid immigration status.",
+      "insight": "This Senate vote signals continued political resistance to stricter F-1 visa rules, reinforcing near-term stability for Indian students under Duration of Status—though long-term policy uncertainty persists amid ongoing litigation and potential regulatory revisions.  \nAdmissions teams should track DHS’s next steps on the vacated rule, monitor federal court developments, and ensure messaging to Indian applicants accurately reflects current status protections without implying permanence or downplaying compliance requirements.",
       "impact": "Low",
       "sources": [
-        "China",
-        "Latin America"
+        "India"
       ],
       "dests": [
-        "UK"
+        "USA"
       ],
-      "translated": true,
-      "origLang": "pt",
-      "relevanceScore": 6,
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
       "id": 3,
-      "title": "UK’s financial threshold rises again for international students",
+      "title": "Vietnam proposes barring its students from studying international curricula until grade 10",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/vietnam-proposes-barring-its-students-from-studying-international-curricula-until-grade-10-5151913.html",
+      "pubDate": "2026-12-03",
+      "summary": "Vietnam’s Ministry of Education and Training has proposed prohibiting students from preschool through grade 9 from enrolling in international curricula, including at private schools. The proposal would allow international curricula only starting from grade 10 onward.",
+      "insight": "This proposal signals potential long-term shifts in Vietnam’s education pipeline, possibly delaying exposure to international curricula and affecting student readiness for undergraduate study abroad—though its impact on demand depends on final implementation, exemptions, and how families adapt through private tutoring or alternative pathways.  \nAdmissions teams should monitor the policy’s final form and enforcement timeline, track trends in Vietnamese students’ pre-university qualifications (e.g., IGCSE, IB, A-Levels), and assess whether increased grade-10+ international schooling creates new cohorts with stronger English and academic preparation for direct entry.",
+      "impact": "Low",
+      "sources": [
+        "Southeast Asia"
+      ],
+      "dests": [],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 4,
+      "title": "Wales turbocharges HE engagement with India",
       "source": "The PIE News",
       "color": "#7b341e",
-      "url": "https://thepienews.com/uk-becomes-less-affordable-for-students/",
-      "pubDate": "2026-11-30",
-      "summary": "The UK has increased the financial threshold that international students must meet to satisfy study visa maintenance requirements. This change takes effect immediately and adds to existing policy barriers affecting international student recruitment.",
-      "insight": "The UK’s higher financial threshold may dampen demand from cost-sensitive international student cohorts, particularly in emerging markets, though its full impact depends on concurrent factors like exchange rates, scholarship availability, and perceptions of post-study work value.  \nAdmissions teams should track application trends from key UK feeder countries, review competitor messaging around affordability and support, and assess whether their own financial guidance and funding options need updating to address heightened cost concerns.",
+      "url": "https://thepienews.com/wales-turbocharges-he-engagement-with-india/",
+      "pubDate": "2026-12-03",
+      "summary": "Wales is introducing new funding to support university partnerships with India. This initiative comes amid a nearly 30% decline in UK study visas granted to Indian students over the past year.",
+      "insight": "Wales’ new funding for India university partnerships signals intensified regional competition for Indian students amid a UK-wide 30% drop in Indian study visas—though it’s unclear whether this reflects broader demand softening or shifting visa policy enforcement rather than declining interest in UK education.  \nAdmissions teams should monitor UK Home Office visa issuance trends by nationality and track how Welsh institutions deploy this funding, as successful collaborations could influence Indian student perceptions of regional UK offerings and inform bilateral recruitment strategies.",
       "impact": "Low",
-      "sources": [],
+      "sources": [
+        "India"
+      ],
       "dests": [
         "UK"
       ],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 6,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 4,
-      "title": "Permanent residency not a guarantee but Canada “needs and wants talent”",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/permanent-residency-not-a-guarantee-but-canada-needs-and-wants-talent/",
-      "pubDate": "2026-12-01",
-      "summary": "Canada’s immigration minister stated that studying internationally in Canada does not automatically lead to permanent residency. However, the country remains committed to maintaining an open pathway for overseas talent.",
-      "insight": "Canada’s clarification that study does not guarantee PR may modestly dampen appeal for PR-focused students from high-intent markets like India and Nigeria, though broader talent demand signals continued openness—impacting competitive positioning relative to peers with clearer post-study pathways.  \nAdmissions teams should track Canadian PR application trends, provincial nominee program updates, and shifts in inquiry volumes from PR-sensitive cohorts, while reviewing how their own post-study work rights and settlement support are communicated to prospective students.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "Canada"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 6,
+      "relevanceScore": 7,
       "insightSource": "qwen"
     },
     {
       "id": 5,
-      "title": "China Proposes Tougher Rules to Curb Skills Certification Fraud",
-      "source": "Sixth Tone",
-      "color": "#922b21",
-      "url": "https://www.sixthtone.com/news/1019293/China Proposes Tougher Rules to Curb Skills Certification Fraud",
-      "pubDate": "2026-12-02",
-      "summary": "China has introduced a draft regulation that would establish the first dedicated rules for vocational skills certifications. The draft prohibits certification institutions from issuing certificates without conducting proper assessments.",
-      "insight": "This regulatory move signals China’s intensified focus on vocational education quality and credential integrity, which may gradually shift domestic perceptions of overseas academic versus vocational pathways—though direct impacts on international student demand remain uncertain and likely medium- to long-term.  \nAdmissions teams should monitor Chinese provincial education authorities’ implementation timelines and any resulting shifts in vocational graduates’ study-abroad aspirations, particularly toward applied undergraduate or postgraduate programs in allied fields.",
+      "title": "From Bengaluru to Mauritius: How 14-year-old Tinsel Mehta secured a prestigious full-tuition scholarship and earned an opportunity to study at Northfields International School",
+      "source": "Times of India (Edu)",
+      "color": "#d4820a",
+      "url": "https://timesofindia.indiatimes.com/education/news/from-bengaluru-to-mauritius-how-14-year-old-tinsel-mehta-secured-a-prestigious-full-tuition-scholarship-and-earned-an-opportunity-to-study-at-northfields-international-school/articleshow/136405652.cms",
+      "pubDate": "2026-12-03",
+      "summary": "Fourteen-year-old Tinsel Mehta from Bengaluru has secured a full-tuition scholarship under the Nsouli Scholars Programme by Inspired Education Group to study at Northfields International School in Mauritius, becoming the first recipient of the programme to study on the island. She will join Year 10, transition from India’s CBSE curriculum to the IGCSE, and pursue her interests in science, music, art, and her aspiration to become a pilot.",
+      "insight": "This story reflects growing Indian student interest in high-quality, globally recognised curricula beyond traditional destinations—though it’s unclear if this signals a broader shift away from the US/UK/AU/NZ or simply diversification toward niche, scholarship-driven pathways in emerging education hubs like Mauritius.  \n\nAdmissions teams should monitor whether Inspired’s scholarship model inspires similar initiatives by other global school networks—and track whether Indian families increasingly weigh holistic development and aviation-related STEM exposure alongside conventional university prep when evaluating international education options.",
       "impact": "Low",
       "sources": [
-        "China"
+        "India"
       ],
       "dests": [],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 6,
+      "relevanceScore": 7,
       "insightSource": "qwen"
     },
     {
       "id": 6,
-      "title": "Foreign university campuses in India: getting the bargain right",
-      "source": "The Hindu (Edu)",
-      "color": "#145a32",
-      "url": "https://www.thehindu.com/newsletter/thedge/foreign-university-campuses-in-india-getting-the-bargain-right/article71768970.ece",
-      "pubDate": "2026-12-02",
-      "summary": "The article discusses India’s policy framework for establishing foreign university campuses in the country, highlighting the 2023 draft regulations that permit such institutions to operate under specific conditions, including minimum capital investment and academic autonomy. It notes that as of mid-2024, no foreign university has yet received formal approval to set up a campus in India despite expressions of interest from several institutions.",
-      "insight": "While the delayed rollout of foreign university campuses in India suggests continued reliance on offshore study, it does not yet signal a near-term shift in demand—student aspirations for global degrees remain strong, though local alternatives could gradually influence long-term decision-making if implementation accelerates.  \nAdmissions teams should track formal approvals, partnership announcements, and enrolment data from pilot institutions, while reviewing messaging around value differentiation—especially regarding post-study work rights, alumni outcomes, and cost-benefit comparisons with emerging domestic options.",
+      "title": "The first university in Southeast Asia to host the UNESCO network",
+      "source": "VnExpress (Giáo dục)",
+      "color": "#b94500",
+      "url": "https://vnexpress.net/dai-hoc-dau-tien-o-dong-nam-a-chu-tri-mang-luoi-cua-unesco-5151313.html",
+      "pubDate": "2026-12-03",
+      "summary": "Duy Tan University, a UNESCO-certified institution in Vietnam, is the first university in Southeast Asia to host a UNESCO network. The network focuses on higher education integration in the digital era and includes four other universities in the region.",
+      "insight": "This development signals growing regional capacity in digital-era higher education, potentially tempering outbound demand from Southeast Asia if students perceive stronger local options—though actual enrollment shifts remain uncertain without data on student awareness, network outcomes, or affordability versus Western degrees.  \nAdmissions teams should track whether UNESCO’s network enhances institutional visibility and graduate employability in the region, and assess if partner universities begin articulating pathways or dual-degree models that could reshape competitive positioning for Southeast Asian applicants.",
       "impact": "Low",
       "sources": [
-        "India"
+        "Southeast Asia"
       ],
       "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 6,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 7,
-      "title": "The Wollongong degree, minus the flight",
-      "source": "The Hindu (Edu)",
-      "color": "#145a32",
-      "url": "https://www.thehindu.com/education/the-wollongong-degree-minus-the-flight/article71765046.ece",
-      "pubDate": "2026-12-02",
-      "summary": "The University of Wollongong operates under the International Financial Services Centres Authority (IFSCA) framework. Its degrees are recognised by Indian employers and qualify holders to apply for postgraduate study in Australia.",
-      "insight": "This news suggests growing Indian student interest in Australian qualifications delivered remotely or via hybrid pathways, potentially reflecting demand for globally recognised degrees with lower cost and visa barriers—though it’s unclear whether this signals broader shifts or remains a niche response to specific regulatory or economic conditions.  \nAdmissions teams should monitor uptake of similar IFSCA-aligned offshore offerings by Australian institutions, track Indian student applications to onshore Australian programs, and assess whether such models erode or complement traditional enrolment pipelines in key feeder markets.",
-      "impact": "Low",
-      "sources": [
-        "India"
-      ],
-      "dests": [
-        "Australia"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 6,
+      "translated": true,
+      "origLang": "vi",
+      "relevanceScore": 7,
       "insightSource": "qwen"
     }
   ]
