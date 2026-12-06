@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-05T08:35:37Z",
-  "count": 8,
-  "totalFetched": 168,
+  "updated": "2026-12-06T08:21:05Z",
+  "count": 7,
+  "totalFetched": 173,
   "articles": [
     {
       "id": 1,
-      "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
+      "title": "UK unis facing £1bn income gap as international recruitment drops",
       "source": "The PIE News",
       "color": "#7b341e",
-      "url": "https://thepienews.com/breaking-uk-home-office-revokes-buckinghamshire-new-universitys-student-sponsor-licence/",
+      "url": "https://thepienews.com/uk-unis-facing-1bn-income-gap-as-international-recruitment-drops/",
       "pubDate": "2026-12-03",
-      "summary": "The UK Home Office has revoked Buckinghamshire New University’s student sponsor licence. This action was taken because the university failed to meet the Home Office’s minimum course completion requirement for international students.",
-      "insight": "This revocation signals heightened UK Home Office scrutiny of student outcomes, potentially amplifying perceptions among international applicants—especially from Asia and Africa—that UK institutions face greater regulatory risk, though direct demand shifts remain uncertain without broader sectoral data.  \nAdmissions teams should monitor Home Office compliance updates and track competitor institutions’ licence statuses, while reviewing their own retention and completion metrics to proactively address any emerging vulnerabilities in visa sponsorship readiness.",
-      "impact": "High",
+      "summary": "International student recruitment in UK universities has declined by 15% year on year, according to the Office for Students (OfS). This drop is projected to create a £1 billion income shortfall for the higher education sector.",
+      "insight": "The 15% UK international student decline—driven by tightened visa rules, rising costs, and post-study work uncertainty—may signal shifting global preferences, though it doesn’t yet confirm broad demand erosion, as regional variations and data lag complicate direct inference.  \nAdmissions teams should track real-time application trends from key source markets, assess competitor messaging on affordability and post-graduation pathways, and review their own visa support and financial aid offerings—not as an immediate crisis response, but as prudent strategic calibration.",
+      "impact": "Low",
       "sources": [],
       "dests": [
         "UK"
@@ -24,19 +24,17 @@
     },
     {
       "id": 2,
-      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
+      "title": "The UK study visa data through September 2026 in four charts",
       "source": "ICEF Monitor",
       "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/australia-most-onshore-study-visa-applicants-now-have-to-pay-an-additional-au1500/",
+      "url": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts/",
       "pubDate": "2026-12-04",
-      "summary": "As of 28 November 2026, most international students already in Australia applying onshore for a Student visa (subclass 500) must pay an additional AU$1,500 fee, with exceptions for ELICOS and ASEAN students. The same AU$1,500 onshore surcharge also applies to onshore applications for partner, parent, and child visas, as well as Temporary Graduate visas (subclass 485).",
-      "insight": "This AU$1,500 onshore student visa surcharge—targeting Southeast Asian students already in Australia—may dampen renewal and pathway decisions, potentially shifting demand toward offshore application routes or alternative destinations, though its net impact on overall enrolment volumes remains uncertain amid broader cost-of-living and policy trends.  \nAdmissions teams should track onshore-to-offshore application conversion rates among Southeast Asian cohorts and assess whether partner institutions in ASEAN countries report increased inquiries about pre-departure enrolment, while reviewing scholarship eligibility criteria to offset new financial barriers.",
+      "summary": "UK student visa application volumes have decreased, withdrawals have increased significantly, and the number of student visas issued in 2026 has declined substantially through September. The article presents these trends using four charts and is published on ICEF Monitor.",
+      "insight": "UK student visa application declines and rising withdrawals through September 2026 may reflect tightening immigration policies, cost-of-living pressures, or shifting preferences among international students—though causality remains unclear and regional variations likely dilute any single interpretation.  \nAdmissions teams should track UK visa refusal rates, source-market-specific application trends, and competitor messaging around post-study work rights, while reviewing their own financial support offerings and pre-departure guidance to mitigate perceived risk.",
       "impact": "Low",
-      "sources": [
-        "Southeast Asia"
-      ],
+      "sources": [],
       "dests": [
-        "Australia"
+        "UK"
       ],
       "translated": false,
       "origLang": null,
@@ -45,19 +43,17 @@
     },
     {
       "id": 3,
-      "title": "UK universities report 12% drop in new international enrolments",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-universities-report-12-drop-in-new-international-enrolments/",
-      "pubDate": "2026-12-04",
-      "summary": "UK universities reported a 12% drop in new international student enrolments. This decline occurred in 17 of the UK’s top 20 recruitment markets, including China and Hong Kong, threatening the government’s £40 billion annual education export target.",
-      "insight": "The 12% drop in UK international enrolments—especially across key markets like China and Hong Kong—may reflect shifting preferences, heightened visa scrutiny, or growing competition, though it’s unclear whether this signals a broad demand decline or UK-specific policy and perception challenges.  \nAdmissions teams should monitor application trends from overlapping source markets, track competitor messaging on post-study work rights and cost-of-living, and assess whether their own visa support, scholarship offerings, and regional outreach align with evolving student priorities and risk perceptions.",
+      "title": "Australia's international education revenue falls for first time since Covid",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/australia-s-international-education-revenue-falls-for-first-time-since-covid-5152409.html",
+      "pubDate": "2026-12-05",
+      "summary": "Australia's international education sector earned A$1 billion less in the July–September quarter compared to the same period a year earlier. This marks the first post-pandemic decline in revenue for the sector, attributed to repeated government policy shifts.",
+      "insight": "Australia’s first post-pandemic revenue decline in international education—driven by policy volatility—may signal growing student sensitivity to regulatory uncertainty, though it’s unclear whether this reflects broader demand shifts or Australia-specific factors like tightened visa rules or reduced pathway clarity.  \nAdmissions teams should track Australian competitor institutions’ enrolment trends, source-market sentiment surveys, and any follow-up policy announcements—particularly around post-study work rights—to assess potential spillover effects on student decision-making across English-speaking destinations.",
       "impact": "Low",
-      "sources": [
-        "China"
-      ],
+      "sources": [],
       "dests": [
-        "UK"
+        "Australia"
       ],
       "translated": false,
       "origLang": null,
@@ -66,20 +62,18 @@
     },
     {
       "id": 4,
-      "title": "H-1B, OPT and STEM OPT processing timelines may change as White House clears USCIS proposal: How the proposed immigration revisions could affect Indian students and graduates seeking employment",
-      "source": "Times of India (Edu)",
-      "color": "#d4820a",
-      "url": "https://timesofindia.indiatimes.com/education/news/h-1b-opt-and-stem-opt-processing-timelines-may-change-as-white-house-clears-uscis-proposal-how-the-proposed-immigration-revisions-could-affect-indian-students-and-graduates-seeking-employment/articleshow/136471125.cms",
-      "pubDate": "2026-12-05",
-      "summary": "The White House has cleared a USCIS proposal to revise premium processing timelines for H-1B, L-1, O-1 petitions, and OPT and STEM OPT applications, which could extend waiting periods for applicants using expedited processing. The proposal is not yet a final rule and must still be published in the Federal Register, undergo public consultation, and receive final regulatory approval.",
-      "insight": "This news signals potential future friction in post-study work pathways for Indian students, possibly dampening perceived ROI of US degrees—though current application volumes remain stable, long-term demand could soften if delays persist across multiple visa categories.  \nAdmissions teams should track USCIS rulemaking timelines and consult legal partners on how proposed OPT/STEM OPT changes might affect yield from India, while reviewing messaging around career support and alternative destinations like Canada or the UK.",
+      "title": "China Issues AI Literacy Requirements for K-12 Students",
+      "source": "Sixth Tone",
+      "color": "#922b21",
+      "url": "https://www.sixthtone.com/news/1019341/China Issues AI Literacy Requirements for K-12 Students",
+      "pubDate": "2026-12-06",
+      "summary": "China has introduced a national framework establishing AI literacy requirements for K-12 students. This framework follows earlier pilot programs that tested AI education in schools across the country.",
+      "insight": "China’s national AI literacy framework signals a long-term shift toward stronger domestic STEM foundations, potentially influencing future demand for overseas undergraduate and postgraduate AI-related programs—but direct near-term impacts on enrolment volumes remain uncertain given evolving domestic capacity.  \nAdmissions teams should track how Chinese schools implement the framework, monitor student participation in AI competitions or projects, and assess whether early exposure increases preference for universities with robust AI curricula, industry links, or research opportunities.",
       "impact": "Low",
       "sources": [
-        "India"
+        "China"
       ],
-      "dests": [
-        "USA"
-      ],
+      "dests": [],
       "translated": false,
       "origLang": null,
       "relevanceScore": 8,
@@ -87,53 +81,34 @@
     },
     {
       "id": 5,
-      "title": "Vietnam proposes restricting international curricula to prioritize national language and history education",
-      "source": "VnExpress (EN)",
-      "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/vietnam-proposes-restricting-international-curricula-to-prioritize-national-language-and-history-education-5152295.html",
-      "pubDate": "2026-12-04",
-      "summary": "Vietnam's Ministry of Education and Training has proposed banning private schools from offering international curricula to Vietnamese students at the preschool, primary, and lower-secondary levels. The proposal aims to ensure Vietnamese students receive sufficient instruction in the Vietnamese language and national history.",
-      "insight": "This policy shift may gradually increase demand for overseas undergraduate and postgraduate study among Vietnamese students, as reduced exposure to international curricula could heighten perceived value of foreign degrees—though direct impact on tertiary enrolment remains uncertain and likely medium-term.  \nAdmissions teams should track Vietnamese student application volumes, English proficiency trends, and shifts in preferred destination countries over the next 12–24 months, while reviewing outreach messaging that highlights language support and foundational academic preparation.",
-      "impact": "High",
+      "title": "Fundação Estudar promotes free event about British universities",
+      "source": "Folha de S.Paulo",
+      "color": "#154360",
+      "url": "https://redir.folha.com.br/redir/online/educacao/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/fundacao-estudar-promove-evento-gratuito-sobre-universidades-britanicas.shtml",
+      "pubDate": "2026-11-27",
+      "summary": "Fundação Estudar is hosting a free online event called “Study in the UK Day” this Saturday, 28 November 2026, to inform Brazilian students about studying at British universities and available financing options. The event will feature representatives from UK educational institutions and international education organizations.",
+      "insight": "This event signals growing Brazilian interest in UK higher education, potentially reflecting shifting preferences amid global uncertainties—but it doesn’t confirm a decline in demand for US, Australian, or New Zealand institutions, as Latin American students often apply broadly across destinations.  \nAdmissions teams should track whether similar initiatives emerge in other Latin American countries and monitor application data from Brazil over the next 12–18 months to assess if UK-focused outreach correlates with measurable shifts in regional application patterns.",
+      "impact": "Low",
       "sources": [
-        "Southeast Asia"
+        "Latin America"
       ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
+      "dests": [
+        "UK"
+      ],
+      "translated": true,
+      "origLang": "pt",
       "relevanceScore": 7,
       "insightSource": "qwen"
     },
     {
       "id": 6,
-      "title": "The Wollongong degree, minus the flight",
-      "source": "The Hindu (Edu)",
-      "color": "#145a32",
-      "url": "https://www.thehindu.com/education/the-wollongong-degree-minus-the-flight/article71765046.ece",
-      "pubDate": "2026-12-02",
-      "summary": "The University of Wollongong operates under the International Financial Services Centres Authority (IFSCA) framework. Its degrees are recognised by Indian employers and qualify holders to apply for postgraduate study in Australia.",
-      "insight": "This news suggests growing Indian student interest in Australian qualifications delivered remotely or via hybrid pathways, potentially reflecting demand for globally recognised degrees with lower cost and visa barriers—though it’s unclear whether this signals broader shifts or remains a niche response to specific regulatory or economic conditions.  \nAdmissions teams should monitor uptake of similar IFSCA-aligned offshore offerings by Australian institutions, track Indian student applications to onshore Australian programs for signs of substitution effects, and assess whether such models warrant complementary pathway partnerships or targeted messaging about on-campus value.",
-      "impact": "Low",
-      "sources": [
-        "India"
-      ],
-      "dests": [
-        "Australia"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 7,
-      "title": "India is opening its doors to British Universities. Are we ready to seize the opportunity?",
-      "source": "HEPI",
-      "color": "#4a235a",
-      "url": "https://www.hepi.ac.uk/2026/12/03/india-is-opening-its-doors-to-british-universities-are-we-ready-to-seize-the-opportunity/",
+      "title": "Wales turbocharges HE engagement with India",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/wales-turbocharges-he-engagement-with-india/",
       "pubDate": "2026-12-03",
-      "summary": "This article is a blog post authored by Leo Jones, Head of Education & Not for Profit Organisations at HSBC UK Bank PLC, written during his return flight from Mumbai after participating in the Great North trade mission to India. The mission included visits to Delhi, Bengaluru, and Mumbai, with education identified as a key focus area amid India’s growing openness to British universities.",
-      "insight": "India’s growing openness to British universities signals potential intensification of competition for high-achieving Indian students, though it doesn’t directly reduce demand for US, Australian, or New Zealand institutions—rather, it may shift perceptions of the UK as a more accessible, locally supported destination.  \nAdmissions teams should monitor Indian student application trends by destination, track bilateral education agreements emerging from such trade missions, and assess whether UK partnerships with Indian institutions create new referral pathways or influence enrolment timing and preferences.",
+      "summary": "Wales is introducing new funding to support university partnerships with India. This initiative follows a nearly 30% decline in UK study visas granted to Indian students over the past year.",
+      "insight": "Wales’ targeted funding for India-facing university partnerships signals growing regional competition for Indian students amid a UK-wide 30% dip in Indian study visas—though it’s unclear whether this reflects broader demand softening or temporary visa processing shifts.  \nAdmissions teams should track Welsh institutions’ recruitment outcomes and India-specific visa approval trends over the next 6–12 months, while reviewing their own India engagement strategies for differentiation beyond scholarships.",
       "impact": "Low",
       "sources": [
         "India"
@@ -147,21 +122,21 @@
       "insightSource": "qwen"
     },
     {
-      "id": 8,
-      "title": "Ministry of Education and Training: Private schools are allowed to teach internationally integrated programs",
-      "source": "VnExpress (Giáo dục)",
-      "color": "#b94500",
-      "url": "https://vnexpress.net/bo-giao-duc-giai-thich-the-nao-ve-de-xuat-cam-hoc-sinh-lop-1-9-hoc-chuong-trinh-quoc-te-5152490.html",
-      "pubDate": "2026-12-04",
-      "summary": "The Ministry of Education and Training permits private schools in Vietnam to teach internationally integrated programs that combine Vietnamese and foreign curricula for students in grades 1–9. However, private schools are not allowed to offer purely international programs to students in those grades.",
-      "insight": "This policy signals growing domestic capacity in Vietnam for bilingual, internationally aligned K–9 education, potentially delaying or reshaping future demand for undergraduate study abroad—though its impact on tertiary enrolment remains uncertain and likely indirect.  \nAdmissions teams should monitor Vietnamese student application trends over the next 2–3 years, particularly shifts in grade-level distribution and stated motivations, while assessing whether partner schools or agents report changing parental preferences around timing and destination choice.",
+      "id": 7,
+      "title": "Vietnam proposes barring its students from studying international curricula until grade 10",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/vietnam-proposes-barring-its-students-from-studying-international-curricula-until-grade-10-5151913.html",
+      "pubDate": "2026-12-03",
+      "summary": "Vietnam’s Ministry of Education and Training has proposed prohibiting students from preschool through grade 9 from enrolling in international curricula, including at private schools. The proposal would allow international curricula only starting from grade 10 onward.",
+      "insight": "This proposal signals potential long-term shifts in Vietnam’s education pipeline, possibly delaying exposure to international curricula and affecting student readiness for undergraduate study abroad—though its impact on demand depends on final implementation, exemptions, and how families adapt.  \nAdmissions teams should monitor the policy’s final form and enforcement timeline, while assessing whether Vietnamese students increasingly seek alternative pathways (e.g., foundation programs or regional boarding schools) to bridge the pre-grade-10 gap before applying.",
       "impact": "Low",
       "sources": [
         "Southeast Asia"
       ],
       "dests": [],
-      "translated": true,
-      "origLang": "vi",
+      "translated": false,
+      "origLang": null,
       "relevanceScore": 7,
       "insightSource": "qwen"
     }
