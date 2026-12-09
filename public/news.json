@@ -1,58 +1,20 @@
 {
-  "updated": "2026-12-08T11:31:19Z",
-  "count": 9,
-  "totalFetched": 153,
+  "updated": "2026-12-09T12:11:44Z",
+  "count": 3,
+  "totalFetched": 144,
   "articles": [
     {
       "id": 1,
-      "title": "UK unis facing £1bn income gap as international recruitment drops",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-unis-facing-1bn-income-gap-as-international-recruitment-drops/",
-      "pubDate": "2026-12-03",
-      "summary": "International student recruitment in UK universities has fallen by 15% year on year, according to the Office for Students (OfS). This decline is expected to create a £1 billion income shortfall for the higher education sector.",
-      "insight": "The 15% drop in UK international enrolments—driven by tighter visa rules, rising costs, and shifting perceptions—may signal softening demand in overlapping source markets, though it doesn’t automatically imply parallel declines elsewhere due to differing policy, pricing, and reputational contexts.  \nAdmissions teams should track real-time application trends from key regions like India and Nigeria, benchmark against peer institutions’ yield rates, and assess whether their value proposition—especially around post-study work rights and affordability—remains competitive amid growing global student mobility options.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 2,
-      "title": "The UK study visa data through September 2026 in four charts",
+      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
       "source": "ICEF Monitor",
       "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts/",
+      "url": "https://monitor.icef.com/2026/12/australia-most-onshore-study-visa-applicants-now-have-to-pay-an-additional-au1500/",
       "pubDate": "2026-12-04",
-      "summary": "UK student visa application volumes have decreased, withdrawals have increased significantly, and the number of student visas issued in 2026 has declined substantially through September. The article presents these trends using four charts and is published on ICEF Monitor.",
-      "insight": "UK student visa application declines and rising withdrawals through September 2026 may reflect tightening immigration policies, cost-of-living pressures, or shifting preferences among international students—though causality remains unclear and regional variations likely dilute any single interpretation.  \nAdmissions teams should track UK visa refusal rates, source-market-specific application trends, and competitor messaging around post-study work rights, while reviewing their own financial support offerings and pre-departure guidance to mitigate perceived risk.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 3,
-      "title": "Indian education agents push back on Australia’s proposed student visa deposits",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/indian-education-agents-push-back-on-australias-proposed-student-visa-deposits/",
-      "pubDate": "2026-12-04",
-      "summary": "The Australian Association of Education Representatives in India (AAERI) estimates that families financing a three-year degree in Australia could be required to transfer AUD $97,500 before a student applies for a visa under the proposed student visa deposit policy. AAERI opposes the requirement and urges Australia to accept verified savings, scholarships, and education loans as valid proof of financial capacity instead.",
-      "insight": "This proposal signals growing regulatory scrutiny of financial capacity in Australia’s student visa system, potentially dampening Indian student demand if perceived as burdensome—though actual impact depends on final policy design and enforcement, and may indirectly influence perceptions of other English-speaking destinations.  \nAdmissions teams should monitor Australian policy developments closely, assess how Indian agents and families respond to deposit requirements, and review their own financial evidence guidelines to ensure clarity and alignment with evolving regional expectations.",
+      "summary": "As of 28 November 2026, most international students already in Australia applying onshore for a Student visa (subclass 500) must pay an additional AU$1,500 fee, with exceptions for ELICOS and ASEAN students. The same AU$1,500 onshore surcharge also applies to onshore applications for partner, parent, and child visas, as well as Temporary Graduate visas (subclass 485).",
+      "insight": "This AU$1,500 onshore student visa surcharge—targeting Southeast Asian students already in Australia—may dampen renewal and pathway decisions, potentially shifting demand toward offshore application routes or alternative destinations, though its net impact on overall enrolment volumes remains uncertain amid broader cost-of-living and post-study work factors.  \nAdmissions teams should track onshore-to-offshore application ratios and student inquiries from ASEAN countries, while reviewing messaging around visa cost transparency and financial planning support—noting that policy adjustments often precede broader regulatory tightening.",
       "impact": "Low",
       "sources": [
-        "India"
+        "Southeast Asia"
       ],
       "dests": [
         "Australia"
@@ -63,92 +25,14 @@
       "insightSource": "qwen"
     },
     {
-      "id": 4,
-      "title": "UK universities report 12% drop in new international enrolments",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-universities-report-12-drop-in-new-international-enrolments/",
-      "pubDate": "2026-12-04",
-      "summary": "UK universities reported a 12% drop in new international student enrolments. This decline occurred in 17 of the UK’s top 20 recruitment markets, including China and Hong Kong, threatening the government’s £40 billion annual education export target.",
-      "insight": "The 12% drop in UK international enrolments—especially across key markets like China and Hong Kong—may reflect shifting preferences, heightened visa scrutiny, or growing competition, though it’s unclear whether this signals a broad demand decline or UK-specific policy and perception challenges.  \nAdmissions teams should monitor application trends from overlapping source markets, track competitor messaging on post-study work rights and cost-of-living, and assess whether their own visa support, scholarship offerings, and regional outreach align with evolving student priorities and risk perceptions.",
-      "impact": "Low",
-      "sources": [
-        "China"
-      ],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 5,
-      "title": "Students at Buckinghamshire New University will no longer be eligible for Graduate Route visa",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/students-at-buckinghamshire-new-university-will-no-longer-be-eligible-for-graduate-route-visa/",
-      "pubDate": "2026-12-07",
-      "summary": "Buckinghamshire New University (BNU) has had its sponsor licence revoked, rendering its final-year international students ineligible to apply for the Graduate Route visa. This decision was announced last week and reported by The PIE News.",
-      "insight": "This news signals heightened regulatory scrutiny of UK university compliance, potentially amplifying international students’ visa security concerns—though direct demand shifts remain uncertain, it may subtly erode confidence in institutions with weaker compliance track records across English-speaking study destinations.  \nAdmissions teams should monitor Home Office enforcement trends and student sentiment in key source markets, particularly regarding sponsor licence stability, while reviewing their own compliance readiness and messaging around post-study work pathways to preempt reputational or recruitment risks.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 6,
-      "title": "Sri Lanka plans tighter oversight of transnational education",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/sri-lanka-plans-tighter-oversight-of-transnational-education/",
-      "pubDate": "2026-12-07",
-      "summary": "Sri Lanka plans to introduce a new policy in 2027 that will require around 1,000 transnational education providers to register and undergo site inspections. This initiative aims to strengthen oversight of transnational education in the country.",
-      "insight": "Sri Lanka’s planned 2027 registration and inspection regime for transnational education providers may indirectly influence outbound student demand, as tighter domestic quality controls could erode confidence in local offshore programmes and modestly increase interest in direct overseas study—though actual enrolment shifts depend on affordability, visa pathways, and perceived institutional prestige.  \nAdmissions teams should monitor Sri Lankan student application trends from late 2025 onward, track how local universities respond to the new policy (e.g., partnerships or programme withdrawals), and assess whether counsellors report rising queries about full-degree options abroad—particularly in STEM and business fields where transnational offerings are most prevalent.",
-      "impact": "Low",
-      "sources": [
-        "South Asia"
-      ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 7,
-      "title": "Are UGC regulations becoming a barrier for foreign university campuses in India?",
-      "source": "The Hindu (Edu)",
-      "color": "#145a32",
-      "url": "https://www.thehindu.com/education/are-ugc-regulations-becoming-a-barrier-for-foreign-university-campuses-in-india/article71742739.ece",
-      "pubDate": "2026-12-07",
-      "summary": "The University Grants Commission (UGC) has the authority to cancel approval for foreign university campuses operating in India if their activities are deemed “against the interest of India.” The UGC also retains sole discretion to interpret its regulations and impose “any other conditions” as it deems necessary.",
-      "insight": "This UGC policy shift introduces regulatory uncertainty for foreign universities in India, potentially dampening student confidence in India-based campuses and indirectly influencing perceptions of academic stability—though its direct impact on outbound demand to traditional destinations remains unclear pending implementation clarity.  \nAdmissions teams should monitor Indian student application trends, especially from high-propensity regions, and track how domestic regulatory developments intersect with broader sentiment around international education quality and visa pathway reliability.",
-      "impact": "Low",
-      "sources": [
-        "India"
-      ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 8,
-      "title": "ĐH Kinh tế TP HCM cấp 50 học bổng toàn phần cho sinh viên Vanuatu",
+      "id": 2,
+      "title": "Đề xuất cấp học bổng du học đến 1,2 tỷ đồng/năm cho học sinh, sinh viên tài năng",
       "source": "VnExpress (Giáo dục)",
       "color": "#b94500",
-      "url": "https://vnexpress.net/dh-kinh-te-tp-hcm-cap-50-hoc-bong-toan-phan-cho-sinh-vien-vanuatu-5153429.html",
-      "pubDate": "2026-12-07",
-      "summary": "The University of Economics Ho Chi Minh City (UEH) is offering 50 full scholarships to students from the Republic of Vanuatu. Each scholarship covers 100% tuition fees, accommodation, and a monthly living allowance of 200 USD.",
-      "insight": "UEH’s targeted scholarship program for Vanuatu students reflects growing South–South academic partnerships and may indicate shifting demand among Pacific Island nations, though its direct impact on traditional Anglophone destination markets remains uncertain without evidence of broader regional spillover effects.  \nAdmissions teams should monitor enrolment trends from Vanuatu and neighbouring Pacific Island countries in their own institutions, as well as any policy shifts in Vanuatu’s education ministry or bilateral agreements that could influence student mobility preferences over the next 12–24 months.",
+      "url": "https://vnexpress.net/de-xuat-cap-hoc-bong-du-hoc-den-1-2-ty-dong-nam-cho-hoc-sinh-sinh-vien-tai-nang-5152820.html",
+      "pubDate": "2026-12-06",
+      "summary": "The article proposes offering scholarships of 700 million to 1.2 billion VND per year to talented students for overseas study. Recipients must commit to returning and working in Vietnam for at least 6 to 12 years.",
+      "insight": "This scholarship initiative signals potential downward pressure on outbound student numbers from Vietnam, particularly among high-achieving candidates who might otherwise choose Western destinations—though actual impact depends on implementation speed, eligibility clarity, and perceived career ROI in Vietnam versus abroad.  \nAdmissions teams should track uptake data and government announcements over the next 12–18 months, while reviewing their Vietnam recruitment messaging to emphasize post-study work pathways, alumni outcomes, and long-term global mobility advantages that contrast with domestic return-of-service obligations.",
       "impact": "Low",
       "sources": [
         "Southeast Asia"
@@ -160,19 +44,19 @@
       "insightSource": "qwen"
     },
     {
-      "id": 9,
-      "title": "China Proposes Tougher Rules to Curb Skills Certification Fraud",
-      "source": "Sixth Tone",
-      "color": "#922b21",
-      "url": "https://www.sixthtone.com/news/1019293/China Proposes Tougher Rules to Curb Skills Certification Fraud",
-      "pubDate": "2026-12-08",
-      "summary": "China has introduced a draft regulation that would be the first dedicated national rule governing vocational skills certifications. The draft prohibits certification institutions from issuing certificates without conducting proper assessments.",
-      "insight": "This draft regulation signals China’s intensified focus on vocational education quality and credential integrity, which may gradually shift domestic perceptions of overseas qualifications—though its direct impact on student demand for bachelor’s or postgraduate degrees remains uncertain.  \nAdmissions teams should monitor Chinese provincial education authorities’ implementation timelines and any resulting shifts in vocational graduates’ study-abroad intentions, particularly for applied undergraduate and pathway programs in STEM and trades.",
+      "id": 3,
+      "title": "New Zealand international enrolments top 91,000 as education exports pass NZ$5bn",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/new-zealand-international-enrolments-top-91000-as-education-exports-pass-nz5bn/",
+      "pubDate": "2026-12-09",
+      "summary": "New Zealand recorded 91,120 international student enrolments between January and August 2026, representing a 9% increase compared to the same period in the previous year. Education-related travel exports reached NZ$5.1 billion during that period, exceeding the government’s NZ$4.77 billion interim target ahead of schedule.",
+      "insight": "New Zealand’s strong international enrolment growth and early achievement of its education export target suggest sustained global demand for English-speaking study destinations, though it remains unclear whether this reflects broader sector-wide momentum or NZ-specific policy, marketing, or visa advantages.  \nAdmissions teams should monitor NZ’s visa processing times, post-study work rights updates, and regional student origin shifts—particularly in Asia and the Pacific—as potential indicators of evolving preferences that may influence competitor positioning or source market strategies.",
       "impact": "Low",
-      "sources": [
-        "China"
+      "sources": [],
+      "dests": [
+        "New Zealand"
       ],
-      "dests": [],
       "translated": false,
       "origLang": null,
       "relevanceScore": 8,
