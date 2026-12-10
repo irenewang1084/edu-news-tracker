@@ -1,23 +1,21 @@
 {
-  "updated": "2026-12-09T12:11:44Z",
-  "count": 3,
-  "totalFetched": 144,
+  "updated": "2026-12-10T14:55:21Z",
+  "count": 6,
+  "totalFetched": 162,
   "articles": [
     {
       "id": 1,
-      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
+      "title": "The UK study visa data through September 2026 in four charts",
       "source": "ICEF Monitor",
       "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/australia-most-onshore-study-visa-applicants-now-have-to-pay-an-additional-au1500/",
+      "url": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts/",
       "pubDate": "2026-12-04",
-      "summary": "As of 28 November 2026, most international students already in Australia applying onshore for a Student visa (subclass 500) must pay an additional AU$1,500 fee, with exceptions for ELICOS and ASEAN students. The same AU$1,500 onshore surcharge also applies to onshore applications for partner, parent, and child visas, as well as Temporary Graduate visas (subclass 485).",
-      "insight": "This AU$1,500 onshore student visa surcharge—targeting Southeast Asian students already in Australia—may dampen renewal and pathway decisions, potentially shifting demand toward offshore application routes or alternative destinations, though its net impact on overall enrolment volumes remains uncertain amid broader cost-of-living and post-study work factors.  \nAdmissions teams should track onshore-to-offshore application ratios and student inquiries from ASEAN countries, while reviewing messaging around visa cost transparency and financial planning support—noting that policy adjustments often precede broader regulatory tightening.",
+      "summary": "UK student visa application volumes have decreased, withdrawals have increased significantly, and the number of student visas issued in 2026 has declined substantially through September. The article presents these trends using four charts and is published on ICEF Monitor.",
+      "insight": "UK student visa application declines and rising withdrawals through September 2026 may reflect tightening immigration policies, cost-of-living pressures, or shifting preferences among international students—though causality remains unclear and regional variations likely dilute any single interpretation.  \nAdmissions teams should track UK visa refusal rates, source-market-specific application trends, and competitor messaging around post-study work rights, while reviewing their own financial support offerings and pre-departure guidance to mitigate perceived risk.",
       "impact": "Low",
-      "sources": [
-        "Southeast Asia"
-      ],
+      "sources": [],
       "dests": [
-        "Australia"
+        "UK"
       ],
       "translated": false,
       "origLang": null,
@@ -26,40 +24,101 @@
     },
     {
       "id": 2,
-      "title": "Đề xuất cấp học bổng du học đến 1,2 tỷ đồng/năm cho học sinh, sinh viên tài năng",
-      "source": "VnExpress (Giáo dục)",
-      "color": "#b94500",
-      "url": "https://vnexpress.net/de-xuat-cap-hoc-bong-du-hoc-den-1-2-ty-dong-nam-cho-hoc-sinh-sinh-vien-tai-nang-5152820.html",
-      "pubDate": "2026-12-06",
-      "summary": "The article proposes offering scholarships of 700 million to 1.2 billion VND per year to talented students for overseas study. Recipients must commit to returning and working in Vietnam for at least 6 to 12 years.",
-      "insight": "This scholarship initiative signals potential downward pressure on outbound student numbers from Vietnam, particularly among high-achieving candidates who might otherwise choose Western destinations—though actual impact depends on implementation speed, eligibility clarity, and perceived career ROI in Vietnam versus abroad.  \nAdmissions teams should track uptake data and government announcements over the next 12–18 months, while reviewing their Vietnam recruitment messaging to emphasize post-study work pathways, alumni outcomes, and long-term global mobility advantages that contrast with domestic return-of-service obligations.",
+      "title": "Students at Buckinghamshire New University will no longer be eligible for Graduate Route visa",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/students-at-buckinghamshire-new-university-will-no-longer-be-eligible-for-graduate-route-visa/",
+      "pubDate": "2026-12-07",
+      "summary": "Buckinghamshire New University (BNU) has had its sponsor licence revoked, rendering its final-year international students ineligible to apply for the Graduate Route visa. This decision was announced last week and reported by The PIE News.",
+      "insight": "This news signals heightened regulatory scrutiny of UK university compliance, potentially amplifying international students’ visa security concerns—though direct demand shifts remain uncertain, it may subtly erode confidence in institutions with weaker compliance track records across English-speaking study destinations.  \nAdmissions teams should monitor Home Office enforcement trends and student sentiment in key source markets, particularly regarding sponsor licence stability, while reviewing their own compliance readiness and messaging around post-study work pathways to preempt reputational or recruitment risks.",
       "impact": "Low",
-      "sources": [
-        "Southeast Asia"
+      "sources": [],
+      "dests": [
+        "UK"
       ],
-      "dests": [],
-      "translated": true,
-      "origLang": "vi",
+      "translated": false,
+      "origLang": null,
       "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
       "id": 3,
-      "title": "New Zealand international enrolments top 91,000 as education exports pass NZ$5bn",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/new-zealand-international-enrolments-top-91000-as-education-exports-pass-nz5bn/",
+      "title": "Indian students protest U.K. university’s revoked licence",
+      "source": "The Hindu (Edu)",
+      "color": "#145a32",
+      "url": "https://www.thehindu.com/news/international/indian-students-protest-uk-universitys-revoked-licence/article71795746.ece",
       "pubDate": "2026-12-09",
-      "summary": "New Zealand recorded 91,120 international student enrolments between January and August 2026, representing a 9% increase compared to the same period in the previous year. Education-related travel exports reached NZ$5.1 billion during that period, exceeding the government’s NZ$4.77 billion interim target ahead of schedule.",
-      "insight": "New Zealand’s strong international enrolment growth and early achievement of its education export target suggest sustained global demand for English-speaking study destinations, though it remains unclear whether this reflects broader sector-wide momentum or NZ-specific policy, marketing, or visa advantages.  \nAdmissions teams should monitor NZ’s visa processing times, post-study work rights updates, and regional student origin shifts—particularly in Asia and the Pacific—as potential indicators of evolving preferences that may influence competitor positioning or source market strategies.",
+      "summary": "The U.K. Home Office revoked a university’s licence last week due to its failure to meet the minimum course completion requirement for international students. Indian students are protesting this decision.",
+      "insight": "This incident signals potential volatility in the UK’s regulatory environment for international education, possibly amplifying student and agent concerns about visa compliance risks—though direct demand shifts remain unconfirmed without broader data on Indian applicant trends.  \nAdmissions teams should monitor Indian social media sentiment, agent feedback, and application volume changes over the next 2–3 months, while reviewing how their own academic integrity and completion support mechanisms align with evolving Home Office expectations.",
       "impact": "Low",
-      "sources": [],
+      "sources": [
+        "India"
+      ],
       "dests": [
-        "New Zealand"
+        "UK"
       ],
       "translated": false,
       "origLang": null,
       "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 4,
+      "title": "UK and China sign five-year education pact as Powell heads to Beijing",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/uk-and-china-sign-five-year-education-pact-as-powell-heads-to-beijing/",
+      "pubDate": "2026-12-10",
+      "summary": "The UK and China have signed a five-year agreement to strengthen structured education cooperation. UK Education Secretary Lucy Powell and Chinese Education Minister Huai Jinpeng formalized the pact during the UK-China Education Summit in Beijing.",
+      "insight": "This UK-China education pact signals renewed bilateral commitment to structured academic collaboration, potentially reinforcing China’s preference for UK study—though its direct impact on overall Chinese student demand remains uncertain amid broader geopolitical and economic factors.  \nAdmissions teams should monitor UK visa policy updates, scholarship announcements tied to the agreement, and shifts in Chinese student application patterns to UK institutions, particularly in priority disciplines named in the summit agenda.",
+      "impact": "Low",
+      "sources": [
+        "China"
+      ],
+      "dests": [
+        "UK"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 5,
+      "title": "UK universities face $1.3B shortfall as international student numbers drop",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/uk-universities-face-1-3b-shortfall-as-international-student-numbers-drop-5153394.html",
+      "pubDate": "2026-12-10",
+      "summary": "UK universities are facing a £1 billion (US$1.29 billion) financial shortfall due to a sharp decline in international student recruitment. This shortfall has raised concerns that some institutions may require major restructuring to remain viable.",
+      "insight": "The UK’s reported £1 billion shortfall—driven by falling international enrolments—may reflect broader shifts in global student mobility, including tightened visa rules, rising costs, or changing perceptions of value, though it’s unclear how much this signals demand erosion versus temporary policy disruption.  \nAdmissions teams should track competitor pricing, scholarship offerings, and visa processing timelines in key source markets, while assessing whether their own institutional messaging aligns with evolving priorities around affordability, post-study work rights, and career outcomes.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "UK"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 6,
+      "title": "Are UGC regulations becoming a barrier for foreign university campuses in India?",
+      "source": "The Hindu (Edu)",
+      "color": "#145a32",
+      "url": "https://www.thehindu.com/education/are-ugc-regulations-becoming-a-barrier-for-foreign-university-campuses-in-india/article71742739.ece",
+      "pubDate": "2026-12-07",
+      "summary": "The University Grants Commission (UGC) has the authority to cancel approval for foreign university campuses operating in India if their activities are deemed “against the interest of India.” The UGC also retains sole discretion to interpret its regulations and impose “any other conditions” as it deems necessary.",
+      "insight": "This UGC policy shift introduces regulatory uncertainty for foreign universities in India, potentially dampening student confidence in India-based campuses and indirectly influencing perceptions of academic stability—though its direct impact on outbound demand to traditional destinations remains unclear pending implementation clarity.  \nAdmissions teams should monitor Indian student application trends, especially from high-propensity regions, and track how domestic regulatory developments intersect with broader sentiment around international education quality and visa pathway reliability.",
+      "impact": "Low",
+      "sources": [
+        "India"
+      ],
+      "dests": [],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 7,
       "insightSource": "qwen"
     }
   ]
