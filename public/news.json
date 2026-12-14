@@ -1,23 +1,21 @@
 {
-  "updated": "2026-12-13T14:04:16Z",
-  "count": 8,
-  "totalFetched": 165,
+  "updated": "2026-12-14T15:00:11Z",
+  "count": 6,
+  "totalFetched": 167,
   "articles": [
     {
       "id": 1,
-      "title": "India, Canada announce 5 education and mobility agreements; joint research, dual degrees and visa facilitation on agenda",
-      "source": "Times of India (Edu)",
-      "color": "#d4820a",
-      "url": "https://timesofindia.indiatimes.com/education/news/india-canada-announce-5-education-and-mobility-agreements-joint-research-dual-degrees-and-visa-facilitation-on-agenda/articleshow/136699108.cms",
-      "pubDate": "2026-12-13",
-      "summary": "India and Canada announced five education and mobility agreements during Prime Minister Narendra Modi’s visit, focusing on cooperation in education, vocational training, professional mobility, and skill development. The agreements include talent exchange, visa facilitation, dual-degree programmes, and joint research initiatives.",
-      "insight": "This development signals potential long-term softening in India’s outbound student demand for traditional Anglophone destinations, as strengthened Canada–India pathways—especially dual degrees and streamlined visas—may divert some high-potential applicants, though actual enrolment shifts will depend on implementation speed and institutional uptake.  \nAdmissions teams should track uptake of these agreements over the next 12–18 months, particularly in STEM and management fields, and assess whether Canadian institutions begin actively recruiting Indian students with co-branded programmes that could influence peer perceptions and application behaviour.",
-      "impact": "Medium",
-      "sources": [
-        "India"
-      ],
+      "title": "The UK study visa data through September 2026 in four charts",
+      "source": "ICEF Monitor",
+      "color": "#1a3a5c",
+      "url": "https://monitor.icef.com/2026/12/the-uk-study-visa-data-through-september-2026-in-four-charts/",
+      "pubDate": "2026-12-04",
+      "summary": "UK student visa application volumes have decreased, withdrawals have increased significantly, and the number of student visas issued in 2026 has declined substantially through September. The article presents these trends using four charts and is published on ICEF Monitor.",
+      "insight": "UK student visa application declines and rising withdrawals through September 2026 may reflect tightening immigration policies, cost-of-living pressures, or shifting preferences among international students—though causality remains unclear and regional variations likely dilute any single interpretation.  \nAdmissions teams should track UK visa refusal rates, source-market-specific application trends, and competitor messaging around post-study work rights, while reviewing their own value propositions in light of perceived UK policy volatility.",
+      "impact": "Low",
+      "sources": [],
       "dests": [
-        "Canada"
+        "UK"
       ],
       "translated": false,
       "origLang": null,
@@ -26,17 +24,36 @@
     },
     {
       "id": 2,
-      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/australia-most-onshore-study-visa-applicants-now-have-to-pay-an-additional-au1500/",
-      "pubDate": "2026-12-04",
-      "summary": "As of 28 November 2026, most international students already in Australia applying onshore for a Student visa (subclass 500) must pay an additional AU$1,500 fee, with exceptions for ELICOS and ASEAN students. The same AU$1,500 onshore surcharge also applies to onshore applications for partner, parent, and child visas, as well as Temporary Graduate visas (subclass 485).",
-      "insight": "This AU$1,500 onshore student visa surcharge—targeting Southeast Asian students already in Australia—may dampen renewal and pathway decisions, potentially shifting demand toward offshore application routes or alternative destinations, though its net impact on overall enrolment remains uncertain amid broader cost-of-living and post-study work factors.  \nAdmissions teams should track onshore-to-offshore application conversion rates and Southeast Asian student inquiries about Australia’s visa pathways, while benchmarking against peer institutions’ messaging on affordability, compliance support, and alternative study options in response to evolving fee structures.",
+      "title": "Indian students protest U.K. university’s revoked licence",
+      "source": "The Hindu (Edu)",
+      "color": "#145a32",
+      "url": "https://www.thehindu.com/news/international/indian-students-protest-uk-universitys-revoked-licence/article71795746.ece",
+      "pubDate": "2026-12-09",
+      "summary": "The U.K. Home Office revoked a university’s licence last week due to its failure to meet the minimum course completion requirement for international students. Indian students are protesting this decision.",
+      "insight": "This incident signals potential volatility in the UK’s regulatory environment for international education, possibly amplifying student and agent concerns about visa compliance risks—though direct demand shifts remain unconfirmed without broader data on application trends or sentiment surveys.  \nAdmissions teams should track UK Home Office enforcement patterns, monitor Indian student inquiries and conversion rates across destinations, and ensure transparent communication about institutional compliance safeguards to preempt reputational or recruitment impacts.",
       "impact": "Low",
       "sources": [
-        "Southeast Asia"
+        "India"
       ],
+      "dests": [
+        "UK"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 3,
+      "title": "Sector reacts to Australia’s long-awaited international education framework",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/sector-reacts-to-australias-long-awaited-international-education-framework/",
+      "pubDate": "2026-12-10",
+      "summary": "The Australian government has released its final International Education and Skills Strategic Framework, which prioritises quality and long-term value over unsustainable growth in international student numbers. Sector bodies have welcomed the framework but cautioned that effective policy implementation is needed to align with its stated goals.",
+      "insight": "Australia’s new framework signals a deliberate shift toward quality and sustainability in international education, which may indirectly influence global student perceptions of Australia as a destination and prompt comparative reassessments of other Anglophone countries’ policies and value propositions.  \nAdmissions teams should monitor Australian visa processing trends, enrolment data by origin market, and competitor messaging—particularly how UK, US, and NZ institutions position themselves on quality, post-study outcomes, and regulatory stability—to inform nuanced market segmentation and value-based recruitment narratives.",
+      "impact": "Low",
+      "sources": [],
       "dests": [
         "Australia"
       ],
@@ -46,114 +63,58 @@
       "insightSource": "qwen"
     },
     {
-      "id": 3,
-      "title": "UK universities report a -12% decline in foreign enrolment for 2026/27",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/uk-universities-report-a-12-decline-in-foreign-enrolment-for-2026-27/",
-      "pubDate": "2026-12-10",
-      "summary": "UK universities reported a 12% decline in foreign enrolment for the 2026/27 academic year, according to BUILA’s Annual Enrolment Survey. The survey attributes this drop to the UK government’s stricter compliance metrics, which are hindering efforts to diversify the countries from which universities recruit international students.",
-      "insight": "The UK’s reported 12% foreign enrolment decline may reflect tightening visa compliance and reduced recruitment flexibility, potentially shifting student demand toward alternative English-speaking destinations—but causality remains uncertain given lagging data, concurrent global mobility trends, and regional source-market variability.  \nAdmissions teams should monitor real-time application volumes and visa refusal rates from key UK-sending markets (e.g., India, Nigeria), assess whether competitor institutions are adjusting outreach or scholarship strategies, and review their own compliance readiness without assuming immediate spillover effects.",
+      "id": 4,
+      "title": "Many British universities are sinking in losses, 44,000 students are at risk of losing their degrees",
+      "source": "VnExpress (Giáo dục)",
+      "color": "#b94500",
+      "url": "https://vnexpress.net/nhieu-dai-hoc-anh-chim-trong-thua-lo-44-000-sinh-vien-nguy-co-mat-bang-5154798.html",
+      "pubDate": "2026-12-11",
+      "summary": "Many British universities are facing severe financial losses, putting them at risk of bankruptcy. As a result, approximately 44,000 students may be unable to complete their degrees and could be left with substantial student loan debt without earning a qualification.",
+      "insight": "This news may dampen international student confidence in UK higher education, particularly among fee-sensitive markets, though demand shifts will depend on how quickly universities stabilise finances and whether competing destinations amplify concerns about degree completion risk.  \nAdmissions teams should monitor UK visa policy updates, competitor marketing responses, and real-time sentiment shifts in key source countries—especially regarding perceptions of institutional stability and degree award assurance—while reviewing their own contingency messaging for students considering multiple destinations.",
       "impact": "Low",
       "sources": [],
       "dests": [
         "UK"
       ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 4,
-      "title": "New Zealand’s international enrolment up 9% for year-to-date through August 2026",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
-      "pubDate": "2026-12-10",
-      "summary": "New government data shows that international student enrolments in New Zealand across universities, private training establishments, schools, and polytechnics increased by 9% from January to August 2026 compared with the same period in 2025. Full-year data is expected to confirm that total international student numbers in 2026 will exceed those in 2025.",
-      "insight": "New Zealand’s 9% year-on-year rise in international enrolments through August 2026 may reflect improved visa processing, enhanced post-study work rights, or shifting regional preferences—but causality isn’t confirmed, and global demand remains uneven across source markets and education sectors.  \nAdmissions teams should track New Zealand’s policy updates, competitor pricing and scholarship shifts, and real-time application trends from overlapping source countries—particularly India, China, and Southeast Asia—to assess potential spillover effects on their own recruitment pipelines.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "New Zealand"
-      ],
-      "translated": false,
-      "origLang": null,
+      "translated": true,
+      "origLang": "vi",
       "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
       "id": 5,
-      "title": "UK and China sign five-year education pact as Powell heads to Beijing",
+      "title": "Waikato eyes India’s first New Zealand university campus",
       "source": "The PIE News",
       "color": "#7b341e",
-      "url": "https://thepienews.com/uk-and-china-sign-five-year-education-pact-as-powell-heads-to-beijing/",
-      "pubDate": "2026-12-10",
-      "summary": "The UK and China have signed a five-year agreement to strengthen structured education cooperation. UK Education Secretary Lucy Powell and Chinese Education Minister Huai Jinpeng formalized the pact during the UK-China Education Summit in Beijing.",
-      "insight": "This UK-China education pact signals renewed bilateral commitment to structured academic collaboration, potentially reinforcing China’s preference for UK study—though its direct impact on overall Chinese student demand remains uncertain amid broader geopolitical and economic factors.  \nAdmissions teams should monitor UK visa policy updates, scholarship announcements tied to the agreement, and shifts in Chinese student application patterns to UK institutions, particularly in priority disciplines named in the summit agenda.",
+      "url": "https://thepienews.com/waikato-eyes-indias-first-new-zealand-university-campus/",
+      "pubDate": "2026-12-11",
+      "summary": "The University of Waikato is proposing to establish New Zealand’s first university campus in Hyderabad, India. This initiative aligns with New Zealand’s broader strategy to expand its international education sector, following the precedent set by Australian universities that already operate campuses in India.",
+      "insight": "Waikato’s proposed Hyderabad campus reflects growing institutional confidence in India’s higher education demand and signals potential long-term shifts in student mobility, though it remains unclear whether this will meaningfully reduce outbound enrolment to traditional destinations or simply expand overall participation.  \nAdmissions teams should monitor enrolment trends at Indian branch campuses, local regulatory developments, and student sentiment toward hybrid pathways—while recognising that most high-achieving Indian students still prioritise full-degree experiences abroad for global recognition and post-study opportunities.",
       "impact": "Low",
       "sources": [
-        "China"
+        "India"
       ],
       "dests": [
-        "UK"
+        "Australia",
+        "New Zealand"
       ],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 8,
+      "relevanceScore": 7,
       "insightSource": "qwen"
     },
     {
       "id": 6,
-      "title": "Sikkim launches English training programme for 210 government primary teachers with British Council",
-      "source": "Times of India (Edu)",
-      "color": "#d4820a",
-      "url": "https://timesofindia.indiatimes.com/education/news/sikkim-launches-english-training-programme-for-210-government-primary-teachers-with-british-council/articleshow/136679240.cms",
-      "pubDate": "2026-12-12",
-      "summary": "Sikkim has launched a three-month English training programme in collaboration with the British Council for 210 primary school teachers from the Mangan and Gyalshing districts, selected from 1,020 candidates assessed in November. The blended course includes online modules, virtual orientation, and classroom workshops scheduled for February, focusing on enhancing teachers’ language skills and implementing learner-centred teaching methods through mentorship and micro-teaching sessions.",
-      "insight": "This initiative signals growing investment in English proficiency among Indian educators, potentially reinforcing long-term demand for English-medium higher education—though its direct impact on student enrolment remains uncertain and likely indirect.  \nAdmissions teams should monitor whether such upskilling correlates with increased applications from Sikkim or neighbouring regions, and consider engaging with local education authorities to understand evolving aspirations and support pathways for future students.",
-      "impact": "Medium",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 7,
-      "title": "America's oldest university launches program to study Vietnam, from business to city planning",
-      "source": "VnExpress (EN)",
-      "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/america-s-oldest-university-launches-program-to-study-vietnam-from-business-to-city-planning-5155083.html",
-      "pubDate": "2026-12-13",
-      "summary": "Harvard University has launched a new Vietnam Studies Program that extends beyond traditional history and language instruction to include economics, business, public policy, education, law, urban planning, and urban design. The initiative was announced by Harvard’s vice provost for international affairs during a visit to Hanoi.",
-      "insight": "Harvard’s new Vietnam Studies Program signals growing academic and institutional interest in Vietnam, potentially reflecting broader demand for Vietnam-focused expertise—though direct causal links to student enrollment trends remain uncertain without data on applicant behavior or regional mobility shifts.  \nAdmissions teams should monitor Vietnamese student application volumes, especially for interdisciplinary programs involving Southeast Asian studies, urban development, or public policy, while assessing whether peer institutions launch similar regionally anchored initiatives that could reshape competitive positioning.",
-      "impact": "Medium",
-      "sources": [
-        "Southeast Asia"
-      ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 8,
-      "title": "33 Australian universities to showcase programmes in Chennai on December 11",
-      "source": "The Hindu (Edu)",
-      "color": "#145a32",
-      "url": "https://www.thehindu.com/education/33-australian-universities-to-showcase-programmes-in-chennai-on-december-11/article71800085.ece",
-      "pubDate": "2026-12-10",
-      "summary": "Thirty-three Australian universities will showcase their academic programmes in Chennai on December 11. An Austrade official stated that Australian campuses aim to complement, not compete with, India’s education system.",
-      "insight": "This coordinated Australian university showcase in Chennai signals intensified competition for high-potential Indian students, possibly reflecting both sustained demand and strategic efforts to position Australia as a complementary—rather than alternative—education destination amid evolving regional preferences.  \nAdmissions teams should monitor India-specific application trends, partner institution engagement levels, and any shifts in student inquiries toward transnational or dual-degree pathways, while reviewing their own value propositions around academic alignment and post-study outcomes.",
+      "title": "Philippines first in SE Asia to join UNESCO degree recognition pact",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/philippines-first-in-se-asia-to-join-unesco-degree-recognition-pact/",
+      "pubDate": "2026-12-14",
+      "summary": "The Philippines is the first Southeast Asian country to join the UNESCO Tokyo Convention on the Recognition of Qualifications concerning Higher Education. This agreement aims to provide greater certainty for Filipino students regarding how their degrees will be assessed in countries such as Australia and Japan.",
+      "insight": "The Philippines’ accession to the UNESCO Tokyo Convention signals growing regional alignment on degree recognition, potentially boosting student confidence in transnational education pathways—though its direct impact on demand for US/UK/AU/NZ study remains uncertain without evidence of correlated policy shifts or mobility trends.  \nAdmissions teams should monitor Philippine government communications and university partnerships for early signs of revised articulation pathways or credential evaluation guidance, while reviewing current marketing materials to ensure clarity on degree recognition across target destinations.",
       "impact": "Low",
       "sources": [
-        "India"
+        "Southeast Asia"
       ],
       "dests": [
         "Australia"
