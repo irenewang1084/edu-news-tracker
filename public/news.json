@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-15T20:00:26Z",
-  "count": 6,
-  "totalFetched": 156,
+  "updated": "2026-12-16T12:05:03Z",
+  "count": 4,
+  "totalFetched": 132,
   "articles": [
     {
       "id": 1,
-      "title": "Australia: Most onshore study visa applicants now have to pay an additional AU$1,500",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/australia-most-onshore-study-visa-applicants-now-have-to-pay-an-additional-au1500/",
-      "pubDate": "2026-12-04",
-      "summary": "As of 28 November 2026, most international students already in Australia applying onshore for a Student visa (subclass 500) must pay an additional AU$1,500 fee, with exceptions for ELICOS and ASEAN students. The same AU$1,500 onshore surcharge also applies to onshore applications for partner, parent, and child visas, as well as Temporary Graduate visas (subclass 485).",
-      "insight": "This AU$1,500 onshore student visa surcharge—targeting Southeast Asian students already in Australia—may dampen renewal and pathway decisions, potentially shifting demand toward offshore application routes or alternative destinations, though its net impact on overall enrolment remains uncertain amid broader cost-of-living and post-study work factors.  \nAdmissions teams should monitor onshore-to-offshore application ratios, visa refusal trends, and competitor messaging around affordability and pathway clarity—particularly for Southeast Asian cohorts—while reviewing financial advising resources to proactively address student concerns about unexpected fee increases.",
+      "title": "Dự kiến cấp học bổng 4-8 triệu đồng/tháng cho học sinh, sinh viên xuất sắc",
+      "source": "VnExpress (Giáo dục)",
+      "color": "#b94500",
+      "url": "https://vnexpress.net/chi-tiet-dieu-kien-tieu-chi-cap-quy-hoc-bong-quoc-gia-voi-hoc-sinh-sinh-vien-hoc-vien-thac-si-tien-si-5156493.html",
+      "pubDate": "2026-12-15",
+      "summary": "The National Scholarship Fund is expected to provide monthly scholarships ranging from 4 to 8 million VND for outstanding high school students and university students. Eligible recipients include those who have won provincial-level or higher awards or have published scientific works.",
+      "insight": "This scholarship expansion signals potential upward pressure on domestic higher education quality and affordability in Vietnam, possibly tempering outbound student growth—but its actual impact on international enrolment depends on implementation scale, eligibility rigor, and whether recipients are discouraged from studying abroad.  \n\nAdmissions teams should track uptake rates and beneficiary profiles over the next 12–18 months, particularly whether awardees pursue dual pathways (e.g., local scholarships + overseas degrees) or shift entirely toward domestic options amid rising regional alternatives.",
       "impact": "Low",
       "sources": [
         "Southeast Asia"
       ],
-      "dests": [
-        "Australia"
-      ],
-      "translated": false,
-      "origLang": null,
+      "dests": [],
+      "translated": true,
+      "origLang": "vi",
       "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
       "id": 2,
-      "title": "UK universities report a -12% decline in foreign enrolment for 2026/27",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/uk-universities-report-a-12-decline-in-foreign-enrolment-for-2026-27/",
-      "pubDate": "2026-12-10",
-      "summary": "UK universities reported a 12% decline in foreign enrolment for the 2026/27 academic year, according to BUILA’s Annual Enrolment Survey. The decline is attributed to the UK government’s stricter compliance metrics, which are undermining the International Education Strategy’s goal of increasing diversity in the countries from which students are recruited.",
-      "insight": "The UK’s reported 12% drop in foreign enrolment for 2026/27 may reflect tightening visa compliance and reduced appeal among some source markets, though it remains unclear whether this signals broader global demand shifts or is largely policy-driven and UK-specific.  \nAdmissions teams should monitor real-time application trends from key UK-competitive markets—especially India, Nigeria, and China—as well as visa refusal rates and agent sentiment, while reviewing their own value propositions against evolving perceptions of post-study work and regulatory stability.",
+      "title": "Giành học bổng 9,5 tỷ đồng du học Mỹ với bài luận về bát canh rau đay của bà",
+      "source": "VnExpress (Giáo dục)",
+      "color": "#b94500",
+      "url": "https://vnexpress.net/gianh-hoc-bong-9-5-ty-dong-du-hoc-my-voi-bai-luan-ve-bat-canh-rau-day-cua-ba-5155846.html",
+      "pubDate": "2026-12-15",
+      "summary": "Trần Lương Huy has been awarded a scholarship of $91,000 per year to attend Colgate University in the United States. His application included an essay about a pennywort soup prepared by his grandmother, along with strong academic and extracurricular credentials.",
+      "insight": "This story reflects growing appeal of U.S. liberal arts colleges among high-achieving Southeast Asian students who value narrative authenticity and cultural resonance in applications—though it’s unclear whether such essays drive broader demand shifts or remain exceptional outliers.  \nAdmissions teams should monitor whether similar culturally grounded personal statements correlate with higher yield or retention from Southeast Asia, and consider refining essay guidance to support authentic storytelling without prescriptive templates.",
       "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
+      "sources": [
+        "Southeast Asia"
       ],
-      "translated": false,
-      "origLang": null,
+      "dests": [],
+      "translated": true,
+      "origLang": "vi",
       "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
       "id": 3,
-      "title": "New Zealand’s international enrolment up 9% for year-to-date through August 2026",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
-      "pubDate": "2026-12-10",
-      "summary": "New government data shows that international student enrolments in New Zealand across universities, private training establishments, schools, and polytechnics increased by 9% from January to August 2026 compared with the same period in 2025. Full-year data is expected to confirm that total international student numbers in 2026 will exceed those in 2025.",
-      "insight": "New Zealand’s 9% year-on-year rise in international enrolments through August 2026 may reflect improved visa processing, enhanced post-study work rights, or shifting regional preferences—but causality isn’t confirmed, and global demand remains uneven across source markets and education sectors.  \nAdmissions teams should track New Zealand’s policy updates, competitor pricing and scholarship shifts, and real-time application trends from overlapping source countries—particularly India, China, and Southeast Asia—to assess potential spillover effects on their own recruitment pipelines.",
+      "title": "UK Education Committee questions student visa refusals: What Indian applicants need to know about interview practices and Graduate visa eligibility",
+      "source": "Times of India (Edu)",
+      "color": "#d4820a",
+      "url": "https://timesofindia.indiatimes.com/education/news/uk-education-committee-questions-student-visa-refusals-what-indian-applicants-need-to-know-about-interview-practices-and-graduate-visa-eligibility/articleshow/136785167.cms",
+      "pubDate": "2026-12-16",
+      "summary": "The UK House of Commons Education Committee has raised concerns with the Home Secretary about student visa refusals, interview practices, and the assessment of applicants’ credibility and university eligibility for the Graduate visa, particularly amid a 29% decline in Indian student visa grants. The Committee has requested a response from the Home Office by January 4, 2027.",
+      "insight": "This news signals potential reputational and procedural headwinds for UK universities recruiting Indian students, as heightened scrutiny of visa refusals and interviews may amplify perceptions of increased risk or complexity—though actual policy changes remain unconfirmed and demand shifts could reflect broader economic or geopolitical factors beyond visa rules alone.  \nAdmissions teams should monitor Home Office responses due in early 2027, track real-time Indian student application and enrolment trends across destinations, and assess whether partner agents or counsellors report growing concerns about UK visa credibility assessments or Graduate visa uncertainty.",
       "impact": "Low",
-      "sources": [],
+      "sources": [
+        "India"
+      ],
       "dests": [
-        "New Zealand"
+        "UK"
       ],
       "translated": false,
       "origLang": null,
@@ -64,59 +64,23 @@
     },
     {
       "id": 4,
-      "title": "FT probe finds UK Home Office has changed visa criteria – but won’t tell unis the details",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/ft-probe-finds-uk-home-office-has-changed-visa-criteria-but-wont-tell-unis-the-details/",
-      "pubDate": "2026-12-14",
-      "summary": "The UK Home Office issued new internal guidance to UK Visas and Immigration (UKVI) agents shortly before a surge in study visa refusals, according to a Financial Times investigation. The Home Office declined to share the details of these changes with universities, citing concerns that doing so could encourage fraudulent applications.",
-      "insight": "This news signals potential tightening of UK study visa scrutiny, which may dampen demand from risk-averse applicants in key markets like India and Nigeria, though direct impact on global enrolment trends remains uncertain without data on refusal rates or applicant volume shifts.  \nAdmissions teams should track UKVI refusal statistics by nationality and consult agents on ground-level application sentiment, while reviewing their own pre-submission compliance checks to ensure alignment with evolving evidentiary expectations.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 5,
-      "title": "Why has Indian graduate enrolment in the US fallen by a third?",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third/",
-      "pubDate": "2026-12-15",
-      "summary": "Indian graduate enrolment in the US has fallen by a third, while undergraduate enrolment declined only slightly by 1.1%. Advisers attribute the sharp drop in master’s enrolment primarily to visa delays and uncertainty regarding post-study work opportunities, especially for students relying on loans to finance their education.",
-      "insight": "The sharp decline in Indian graduate enrolment in the US—driven by visa delays and uncertainty around post-study work—signals potential softening in demand for US master’s programs among cost-sensitive, employment-driven Indian students, though broader regional trends and undergraduate resilience suggest the shift may reflect specific policy pain points rather than a wholesale market retreat.  \nAdmissions teams should track Indian student applications across degree levels and destinations, monitor real-time visa processing data and employer sponsorship patterns, and assess whether competitors are gaining share in high-demand STEM or business master’s segments—using these insights to refine messaging on support, pathways, and risk mitigation—not as an immediate crisis signal but as a strategic inflection point.",
+      "title": "33 Australian universities to showcase programmes in Chennai on December 11",
+      "source": "The Hindu (Edu)",
+      "color": "#145a32",
+      "url": "https://www.thehindu.com/education/33-australian-universities-to-showcase-programmes-in-chennai-on-december-11/article71800085.ece",
+      "pubDate": "2026-12-10",
+      "summary": "Thirty-three Australian universities will showcase their academic programmes in Chennai on December 11. An Austrade official stated that Australian campuses aim to complement, not compete with, India’s education system.",
+      "insight": "This coordinated Australian university showcase in Chennai signals intensified competition for high-potential Indian students, possibly reflecting both sustained demand and strategic efforts to position Australia as a complementary—rather than alternative—education destination amid evolving regional preferences.  \nAdmissions teams should monitor India-specific application trends, partner institution engagement levels, and any shifts in student inquiries toward transnational pathways or dual-degree models, while assessing whether similar collaborative outreach could strengthen their own visibility in key Tier 2 and 3 Indian cities.",
       "impact": "Low",
       "sources": [
         "India"
       ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 6,
-      "title": "Taught masters slump drives 27k drop in UK international students",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/taught-masters-slump-drives-27k-drop-in-uk-international-students/",
-      "pubDate": "2026-12-15",
-      "summary": "The number of international students at UK universities fell by 26,755 in the 2025/26 academic year. This decline was driven by a 10% drop in new postgraduate taught master’s entrants, extending a three-year downward trend.",
-      "insight": "The UK’s 27k drop in international students—driven by a sustained decline in taught master’s enrolments—may reflect tightening visa policies, rising costs, or shifting perceptions of post-study work value, though it remains unclear how much this signals broader global demand shifts versus UK-specific factors.  \nAdmissions teams should monitor application trends from key source markets (especially India and Nigeria) for similar postgraduate enrolment softness, review competitor messaging around affordability and career outcomes, and assess whether their own taught master’s pathways align with evolving student priorities around ROI and immigration flexibility.",
-      "impact": "Low",
-      "sources": [],
       "dests": [
-        "UK"
+        "Australia"
       ],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 8,
+      "relevanceScore": 7,
       "insightSource": "qwen"
     }
   ]
