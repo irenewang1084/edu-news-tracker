@@ -1,59 +1,40 @@
 {
-  "updated": "2026-12-16T12:05:03Z",
-  "count": 4,
-  "totalFetched": 132,
+  "updated": "2026-12-17T06:50:41Z",
+  "count": 8,
+  "totalFetched": 152,
   "articles": [
     {
       "id": 1,
-      "title": "Dự kiến cấp học bổng 4-8 triệu đồng/tháng cho học sinh, sinh viên xuất sắc",
-      "source": "VnExpress (Giáo dục)",
-      "color": "#b94500",
-      "url": "https://vnexpress.net/chi-tiet-dieu-kien-tieu-chi-cap-quy-hoc-bong-quoc-gia-voi-hoc-sinh-sinh-vien-hoc-vien-thac-si-tien-si-5156493.html",
-      "pubDate": "2026-12-15",
-      "summary": "The National Scholarship Fund is expected to provide monthly scholarships ranging from 4 to 8 million VND for outstanding high school students and university students. Eligible recipients include those who have won provincial-level or higher awards or have published scientific works.",
-      "insight": "This scholarship expansion signals potential upward pressure on domestic higher education quality and affordability in Vietnam, possibly tempering outbound student growth—but its actual impact on international enrolment depends on implementation scale, eligibility rigor, and whether recipients are discouraged from studying abroad.  \n\nAdmissions teams should track uptake rates and beneficiary profiles over the next 12–18 months, particularly whether awardees pursue dual pathways (e.g., local scholarships + overseas degrees) or shift entirely toward domestic options amid rising regional alternatives.",
-      "impact": "Low",
-      "sources": [
-        "Southeast Asia"
-      ],
-      "dests": [],
-      "translated": true,
-      "origLang": "vi",
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 2,
-      "title": "Giành học bổng 9,5 tỷ đồng du học Mỹ với bài luận về bát canh rau đay của bà",
-      "source": "VnExpress (Giáo dục)",
-      "color": "#b94500",
-      "url": "https://vnexpress.net/gianh-hoc-bong-9-5-ty-dong-du-hoc-my-voi-bai-luan-ve-bat-canh-rau-day-cua-ba-5155846.html",
-      "pubDate": "2026-12-15",
-      "summary": "Trần Lương Huy has been awarded a scholarship of $91,000 per year to attend Colgate University in the United States. His application included an essay about a pennywort soup prepared by his grandmother, along with strong academic and extracurricular credentials.",
-      "insight": "This story reflects growing appeal of U.S. liberal arts colleges among high-achieving Southeast Asian students who value narrative authenticity and cultural resonance in applications—though it’s unclear whether such essays drive broader demand shifts or remain exceptional outliers.  \nAdmissions teams should monitor whether similar culturally grounded personal statements correlate with higher yield or retention from Southeast Asia, and consider refining essay guidance to support authentic storytelling without prescriptive templates.",
-      "impact": "Low",
-      "sources": [
-        "Southeast Asia"
-      ],
-      "dests": [],
-      "translated": true,
-      "origLang": "vi",
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 3,
-      "title": "UK Education Committee questions student visa refusals: What Indian applicants need to know about interview practices and Graduate visa eligibility",
+      "title": "US senators introduce new bill to protect OPT permanently and grant dual intent to F-1 students, offering Indian graduates greater immigration flexibility in America",
       "source": "Times of India (Edu)",
       "color": "#d4820a",
-      "url": "https://timesofindia.indiatimes.com/education/news/uk-education-committee-questions-student-visa-refusals-what-indian-applicants-need-to-know-about-interview-practices-and-graduate-visa-eligibility/articleshow/136785167.cms",
-      "pubDate": "2026-12-16",
-      "summary": "The UK House of Commons Education Committee has raised concerns with the Home Secretary about student visa refusals, interview practices, and the assessment of applicants’ credibility and university eligibility for the Graduate visa, particularly amid a 29% decline in Indian student visa grants. The Committee has requested a response from the Home Office by January 4, 2027.",
-      "insight": "This news signals potential reputational and procedural headwinds for UK universities recruiting Indian students, as heightened scrutiny of visa refusals and interviews may amplify perceptions of increased risk or complexity—though actual policy changes remain unconfirmed and demand shifts could reflect broader economic or geopolitical factors beyond visa rules alone.  \nAdmissions teams should monitor Home Office responses due in early 2027, track real-time Indian student application and enrolment trends across destinations, and assess whether partner agents or counsellors report growing concerns about UK visa credibility assessments or Graduate visa uncertainty.",
+      "url": "https://timesofindia.indiatimes.com/education/news/us-senators-introduce-new-bill-to-protect-opt-permanently-and-grant-dual-intent-to-f-1-students-offering-indian-graduates-greater-immigration-flexibility-in-america/articleshow/136808972.cms",
+      "pubDate": "2026-12-17",
+      "summary": "US Senators Andy Kim and John Hickenlooper introduced the Keep Innovators in America Act to permanently protect Optional Practical Training (OPT) by codifying it into federal immigration law. The bill also proposes granting dual intent to F-1 international students, enabling them to pursue permanent residency without compromising their student status.",
+      "insight": "This bill signals potential long-term improvements in US post-study work and immigration pathways for Indian F-1 students, which could modestly bolster the US’s appeal relative to competitors—though passage remains uncertain and implementation timelines are unclear.  \nAdmissions teams should track legislative progress and stakeholder reactions, while updating advising materials cautiously; for now, prioritising clear communication about current OPT rules and realistic immigration expectations remains more actionable than revising recruitment strategy.",
       "impact": "Low",
       "sources": [
         "India"
       ],
+      "dests": [
+        "USA"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 10,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 2,
+      "title": "UK universities report a -12% decline in foreign enrolment for 2026/27",
+      "source": "ICEF Monitor",
+      "color": "#1a3a5c",
+      "url": "https://monitor.icef.com/2026/12/uk-universities-report-a-12-decline-in-foreign-enrolment-for-2026-27/",
+      "pubDate": "2026-12-10",
+      "summary": "UK universities reported a 12% decline in foreign enrolment for the 2026/27 academic year, according to BUILA’s Annual Enrolment Survey. The decline is attributed to the UK government’s stricter compliance metrics, which are undermining the International Education Strategy’s goal of increasing diversity in the countries from which students are recruited.",
+      "insight": "The UK’s reported 12% drop in foreign enrolment for 2026/27 may reflect tightening visa compliance and reduced appeal to certain source markets, though it remains unclear whether this signals broader global demand shifts or is largely UK-specific policy fallout.  \nAdmissions teams should track application trends from key UK-sending countries—especially India, Nigeria, and China—and assess whether competitor institutions are adjusting messaging, partnerships, or support services in response to perceived UK regulatory friction.",
+      "impact": "Low",
+      "sources": [],
       "dests": [
         "UK"
       ],
@@ -63,21 +44,114 @@
       "insightSource": "qwen"
     },
     {
-      "id": 4,
-      "title": "33 Australian universities to showcase programmes in Chennai on December 11",
-      "source": "The Hindu (Edu)",
-      "color": "#145a32",
-      "url": "https://www.thehindu.com/education/33-australian-universities-to-showcase-programmes-in-chennai-on-december-11/article71800085.ece",
+      "id": 3,
+      "title": "New Zealand’s international enrolment up 9% for year-to-date through August 2026",
+      "source": "ICEF Monitor",
+      "color": "#1a3a5c",
+      "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
       "pubDate": "2026-12-10",
-      "summary": "Thirty-three Australian universities will showcase their academic programmes in Chennai on December 11. An Austrade official stated that Australian campuses aim to complement, not compete with, India’s education system.",
-      "insight": "This coordinated Australian university showcase in Chennai signals intensified competition for high-potential Indian students, possibly reflecting both sustained demand and strategic efforts to position Australia as a complementary—rather than alternative—education destination amid evolving regional preferences.  \nAdmissions teams should monitor India-specific application trends, partner institution engagement levels, and any shifts in student inquiries toward transnational pathways or dual-degree models, while assessing whether similar collaborative outreach could strengthen their own visibility in key Tier 2 and 3 Indian cities.",
+      "summary": "New government data shows that international student enrolments in New Zealand across universities, private training establishments, schools, and polytechnics increased by 9% from January to August 2026 compared with the same period in 2025. Full-year data is expected to confirm that total international student numbers in 2026 will exceed those in 2025.",
+      "insight": "New Zealand’s 9% year-on-year rise in international enrolments through August 2026 may reflect improved visa processing, enhanced post-study work rights, or shifting regional preferences—but causality isn’t confirmed, and global demand remains uneven across source markets and education sectors.  \nAdmissions teams should track New Zealand’s policy updates, competitor pricing and scholarship shifts, and real-time application trends from overlapping source countries—particularly India, China, and Southeast Asia—to assess potential spillover effects on their own recruitment pipelines.",
       "impact": "Low",
-      "sources": [
-        "India"
+      "sources": [],
+      "dests": [
+        "New Zealand"
       ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 4,
+      "title": "Education Committee chair grills Home Secretary over “spurious” visa refusals",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/education-committee-chair-grills-home-secretary-over-spurious-visa-refusals/",
+      "pubDate": "2026-12-15",
+      "summary": "Helen Hayes MP, chair of the UK’s Education Committee, has written to Home Secretary Shabana Mahmood expressing concern over the Home Office’s handling of international student visa applications. She described recent visa refusals as “spurious” and warned they are harming legitimate applicants and the universities that have offered them places.",
+      "insight": "This news signals potential reputational and operational headwinds for UK universities, as heightened scrutiny of “spurious” visa refusals may erode trust among prospective students—particularly from high-intent markets—though actual demand shifts remain uncertain pending data on application volumes and refusal trends.  \nAdmissions teams should monitor Home Office policy updates, refusal rate statistics by nationality, and competitor messaging from UK institutions, while reviewing pre-application support resources to proactively address applicant concerns about visa reliability.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "UK"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 5,
+      "title": "Australia overhauls skilled migration points test",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/australia-overhauls-skilled-migration-points-test/",
+      "pubDate": "2026-12-16",
+      "summary": "Australia will introduce a new skilled migration points test that places greater emphasis on higher education, stronger English language proficiency, higher skill levels, and age. The announcement was reported by The PIE News.",
+      "insight": "Australia’s revised skilled migration points test may indirectly influence international student demand by reinforcing perceptions of post-study work and residency pathways as more selective, potentially dampening appeal for some source markets—though actual enrolment impact depends on how students interpret and respond to policy changes over time.  \nAdmissions teams should monitor shifts in Australian student visa application volumes, especially from high-intent markets like India and China, and assess whether competitor nations are adjusting messaging around post-study work rights to capitalise on perceived Australian tightening.",
+      "impact": "Low",
+      "sources": [],
       "dests": [
         "Australia"
       ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 6,
+      "title": "Students are being refused UK visas for not knowing when their university was founded, MPs say",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/education/students-are-being-refused-uk-visas-for-not-knowing-when-their-university-was-founded-mps-say-5156842.html",
+      "pubDate": "2026-12-17",
+      "summary": "The chair of the UK House of Commons Education Committee has called on the Home Office to explain reports that student visa applications have been refused because applicants could not state when their university was founded. This demand follows concerns raised by MPs about the validity and fairness of using such a criterion in visa assessments.",
+      "insight": "This incident highlights growing scrutiny of visa credibility assessments in the UK, potentially amplifying perceptions of procedural unpredictability among international students—though it remains unclear whether this reflects a systemic policy shift or isolated administrative overreach.  \nAdmissions teams should monitor Home Office guidance updates and student sentiment in key source markets, while reviewing pre-visa support materials to ensure clarity on documentation expectations—not as an immediate crisis, but as part of ongoing compliance and communication refinement.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "UK"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 7,
+      "title": "Lib Dems press UK government for “transitional arrangements” for BNU students",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/lib-dems-press-uk-government-for-transitional-arrangements-for-bnu-students/",
+      "pubDate": "2026-12-16",
+      "summary": "Two Liberal Democrat peers have urged the UK government to introduce transitional arrangements for final-year international students at Buckinghamshire New University who can no longer apply for the Graduate Route visa. The call follows changes that have rendered these students ineligible for the visa, and the appeal was reported by The PIE News.",
+      "insight": "This development signals potential volatility in UK visa policy for international graduates, which may indirectly influence student demand for UK degrees—especially among risk-averse applicants from competitive source markets—though broader trends remain more decisive than isolated institutional cases.  \nAdmissions teams should monitor UK Home Office announcements on Graduate Route eligibility and track regional sentiment shifts via agent feedback and application data, particularly for students targeting post-study work opportunities in the UK.",
+      "impact": "Low",
+      "sources": [],
+      "dests": [
+        "UK"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 7,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 8,
+      "title": "HKU ordered to give clear account over degree recognition row in mainland China",
+      "source": "SCMP (Education)",
+      "color": "#7b241c",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378357/hku-ordered-give-clear-account-over-degree-recognition-row-mainland-china",
+      "pubDate": "2026-12-16",
+      "summary": "Hong Kong’s Education Bureau has ordered the University of Hong Kong (HKU) to provide a clear public explanation and safeguard the welfare of affected students following complaints from graduates of its cross-border master’s programmes that their degrees are not being recognised in mainland China. The directive was issued on Wednesday evening, shortly after HKU announced it was addressing student concerns raised on the Rednote platform regarding degree recognition applications in mainland China.",
+      "insight": "This incident highlights growing sensitivity among Chinese students and families regarding degree recognition and cross-border academic mobility, potentially amplifying demand for programmes with unambiguous mainland China accreditation or stronger articulation pathways—though broader enrolment shifts remain uncertain without further evidence of systemic policy change.  \nAdmissions teams should monitor official announcements from China’s Ministry of Education on foreign degree recognition frameworks and track student sentiment on platforms like Rednote and Xiaohongshu, while reviewing how their own articulation agreements and alumni outcomes in mainland China are communicated to prospective applicants.",
+      "impact": "Low",
+      "sources": [
+        "China"
+      ],
+      "dests": [],
       "translated": false,
       "origLang": null,
       "relevanceScore": 7,
