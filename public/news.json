@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-19T05:49:28Z",
-  "count": 9,
-  "totalFetched": 169,
+  "updated": "2026-12-20T05:47:15Z",
+  "count": 5,
+  "totalFetched": 167,
   "articles": [
     {
       "id": 1,
-      "title": "UK universities report a -12% decline in foreign enrolment for 2026/27",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/uk-universities-report-a-12-decline-in-foreign-enrolment-for-2026-27/",
-      "pubDate": "2026-12-10",
-      "summary": "UK universities reported a 12% decline in foreign enrolment for the 2026/27 academic year, according to BUILA’s Annual Enrolment Survey. The decline is attributed to the UK government’s stricter compliance metrics, which are undermining the International Education Strategy’s goal of increasing diversity in the countries from which students are recruited.",
-      "insight": "The UK’s reported 12% drop in foreign enrolment for 2026/27 may reflect tightening visa compliance and reduced appeal to certain source markets, though it remains unclear whether this signals broader global demand shifts or is largely UK-specific policy fallout.  \nAdmissions teams should monitor real-time application trends from key UK-competitive markets—especially India, Nigeria, and Bangladesh—as well as UK visa refusal rates and agent sentiment, while reviewing their own value propositions against evolving affordability and post-study work perceptions.",
+      "title": "Student visas are sorted partly by nationality. The Home Office won’t say how much",
+      "source": "HEPI",
+      "color": "#4a235a",
+      "url": "https://www.hepi.ac.uk/2026/12/11/student-visas-are-sorted-partly-by-nationality-the-home-office-wont-say-how-much/",
+      "pubDate": "2026-12-11",
+      "summary": "Since August 2023, all student visa applications made from outside the UK have been sorted partly by nationality. The UK Home Office has declined to disclose how much nationality influences this sorting process.",
+      "insight": "This news signals potential shifts in UK visa processing fairness and transparency, possibly affecting applicant confidence—especially among students from overrepresented or historically scrutinized nationalities—though direct impacts on global demand remain unclear without data on sorting criteria or outcomes.  \nAdmissions teams should monitor UK visa refusal rates and processing times by nationality, alongside student sentiment surveys and agent feedback, to detect early signs of market disruption or reputational risk in key source regions.",
       "impact": "Low",
       "sources": [],
       "dests": [
@@ -24,146 +24,13 @@
     },
     {
       "id": 2,
-      "title": "New Zealand’s international enrolment up 9% for year-to-date through August 2026",
-      "source": "ICEF Monitor",
-      "color": "#1a3a5c",
-      "url": "https://monitor.icef.com/2026/12/new-zealands-international-enrolment-up-9-for-year-to-date-through-august-2026/",
-      "pubDate": "2026-12-10",
-      "summary": "New government data shows that international student enrolments in New Zealand across universities, private training establishments, schools, and polytechnics increased by 9% from January to August 2026 compared with the same period in 2025. Full-year data is expected to confirm that total international student numbers in 2026 will exceed those in 2025.",
-      "insight": "New Zealand’s 9% year-on-year rise in international enrolments through August 2026 may reflect improved visa processing, enhanced post-study work rights, or shifting regional preferences—but causality isn’t confirmed, and global demand remains uneven across source markets and education sectors.  \nAdmissions teams should track New Zealand’s policy updates, competitor pricing and scholarship shifts, and real-time application trends from overlapping source countries—particularly India, China, and Southeast Asia—to assess potential spillover effects on their own recruitment pipelines.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "New Zealand"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 3,
-      "title": "Lib Dems press UK government for “transitional arrangements” for BNU students",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/lib-dems-press-uk-government-for-transitional-arrangements-for-bnu-students/",
-      "pubDate": "2026-12-16",
-      "summary": "Two Liberal Democrat peers have urged the UK government to introduce transitional arrangements for final-year international students at Buckinghamshire New University who can no longer apply for the Graduate Route visa. The call follows changes that have rendered these students ineligible for the visa, which allows international graduates to stay and work in the UK after completing their studies.",
-      "insight": "This development signals potential volatility in UK visa policy for international graduates, which may dampen student confidence in the UK’s post-study work offer—though its broader impact on global demand remains uncertain without evidence of wider policy shifts or comparative data from other destinations.  \nAdmissions teams should track UK Home Office announcements and student sentiment surveys from key source markets, while reviewing how their own post-study work pathways are communicated to ensure clarity amid evolving regulatory uncertainty.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 4,
-      "title": "UK sector urged to unite as BCA squeeze bites",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/uk-sector-urged-to-unite-as-bca-squeeze-bites/",
-      "pubDate": "2026-12-16",
-      "summary": "Speakers at a PIE webinar urged UK universities to support international students displaced by sponsor licence revocations. Institutions warned that stricter BCA thresholds and rising visa refusal rates have significantly altered recruitment conditions within a single cycle.",
-      "insight": "The UK’s tightening of BCA thresholds and rising visa refusals—particularly affecting students from high-risk regions—may redirect some international applicants toward alternative English-speaking destinations, though demand shifts will depend on how quickly affected students reassess options and whether parallel policy changes emerge elsewhere.  \nAdmissions teams should track UK visa refusal data by nationality, monitor inquiries and application volumes from overlapping source markets, and assess whether partner agents or pathways providers report increased interest in their institutions as potential fallbacks.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 5,
-      "title": "Australia’s net overseas migration falls for third straight year as student arrivals drop",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/australias-net-overseas-migration-falls-for-third-straight-year-as-student-arrivals-drop/",
-      "pubDate": "2026-12-18",
-      "summary": "Australia’s net overseas migration declined for the third consecutive year in 2025/26, according to data from the Australian Bureau of Statistics. This drop was driven primarily by fewer student and permanent migrant arrivals.",
-      "insight": "Australia’s declining net overseas migration—driven partly by fewer international student arrivals—may reflect tightening visa policies, rising costs, or shifting preferences, though it’s unclear whether this signals broader global demand shifts or Australia-specific challenges.  \nAdmissions teams should monitor Australian visa processing times, enrolment trends by source country, and competitor messaging to assess potential spillover effects on student decision-making across English-speaking destinations.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "Australia"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 6,
-      "title": "The Home Office has lost its RAG on compliance",
-      "source": "The PIE News",
-      "color": "#7b341e",
-      "url": "https://thepienews.com/the-home-office-has-lost-its-rag-on-compliance/",
-      "pubDate": "2026-12-18",
-      "summary": "The Home Office has intensified its compliance enforcement actions against international student education providers in the UK. Beth Kennedy, editor of The PIE News, warns that this aggressive approach risks damaging the UK’s reputation as a world-class study destination.",
-      "insight": "This development signals potential reputational headwinds for UK higher education, as intensified compliance enforcement may amplify perceptions of regulatory risk among international students—though actual demand shifts remain uncertain without data on application trends or visa refusal rates.  \nAdmissions teams should monitor UK student visa statistics, agent feedback from key source markets (especially India, Nigeria, and China), and competitor messaging to assess whether concerns about compliance are translating into tangible enrolment decisions or partner sentiment.",
-      "impact": "Low",
-      "sources": [],
-      "dests": [
-        "UK"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 7,
-      "title": "China Issues AI Literacy Requirements for K-12 Students",
-      "source": "Sixth Tone",
-      "color": "#922b21",
-      "url": "https://www.sixthtone.com/news/1019341/China Issues AI Literacy Requirements for K-12 Students",
-      "pubDate": "2026-12-19",
-      "summary": "China has introduced a national framework establishing AI literacy requirements for K-12 students. This framework follows earlier pilot programs that tested AI education in schools across the country.",
-      "insight": "China’s national AI literacy framework for K–12 students may gradually shape a cohort more confident in technical disciplines, potentially increasing demand for advanced STEM and AI-related undergraduate and graduate programs abroad—though direct impact on near-term enrolment remains uncertain due to curriculum implementation timelines and domestic higher education expansion.  \nAdmissions teams should track how this policy influences student subject choices, university application patterns, and perceptions of overseas AI education quality—particularly relative to China’s growing domestic AI degree offerings and scholarship initiatives—while reviewing outreach messaging around computational thinking and interdisciplinary AI pathways.",
-      "impact": "Low",
-      "sources": [
-        "China"
-      ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 8,
-      "title": "India joins EU's €93.5-billion Horizon Europe programme from January 1: What it means for Indian universities, PhD scholars and startups",
-      "source": "Times of India (Edu)",
-      "color": "#d4820a",
-      "url": "https://timesofindia.indiatimes.com/education/news/india-joins-eus-93-5-billion-horizon-europe-programme-from-january-1-what-it-means-for-indian-universities-phd-scholars-and-startups/articleshow/136869414.cms",
-      "pubDate": "2026-12-19",
-      "summary": "India will join the EU’s €93.5-billion Horizon Europe research programme from January 1, 2027, pending completion of formal procedures. This association grants eligible Indian universities, research institutions, startups, and businesses access to funding under Pillar II—covering AI, healthcare, climate, and clean energy—and allows them to lead collaborative projects with European partners, but does not provide automatic individual scholarships, university admissions, or student visas.",
-      "insight": "This development may subtly shift perceptions among high-achieving Indian STEM students and researchers, suggesting enhanced R&D opportunities at home or in Europe—potentially tempering long-term growth in outbound mobility to Anglophone destinations, though current enrolment trends remain largely unaffected.  \nAdmissions teams should monitor uptake of Horizon Europe collaborations by top Indian universities and track whether increased domestic research funding correlates with declining PhD applications abroad, especially in AI, climate, and health sciences.",
-      "impact": "Low",
-      "sources": [
-        "India"
-      ],
-      "dests": [],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 8,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 9,
-      "title": "66% of international students stay to work in Canada, compared to 44% in US: report",
+      "title": "66% of international graduates stay to work in Canada, compared to 44% in US: report",
       "source": "VnExpress (EN)",
       "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/66-of-international-students-stay-to-work-in-canada-compared-to-44-in-us-report-5156467.html",
+      "url": "https://e.vnexpress.net/news/news/education/66-of-international-graduates-stay-to-work-in-canada-compared-to-44-in-us-report-5156467.html",
       "pubDate": "2026-12-19",
-      "summary": "A new global report states that 41% of international graduates remain to work in their study destinations overall. Among these, Canada retains the largest share at 66%, compared to 44% in the United States.",
-      "insight": "This data suggests Canada’s post-study work pathways may be strengthening its competitive appeal, potentially influencing student decision-making—though direct causal links to shifting demand remain uncertain without corroborating application or enrolment trends from key source markets.  \nAdmissions teams should track longitudinal visa approval rates, graduate employment outcomes, and competitor policy updates—particularly Canada’s PGWP extensions and US OPT uncertainties—to assess whether retention differentials are translating into measurable enrolment shifts in their priority regions.",
+      "summary": "A new global report states that 41% of international graduates worldwide remain to work in their study destinations. Among these, Canada retains the highest share at 66%, compared to 44% in the United States.",
+      "insight": "This data suggests Canada’s post-study work pathways may be strengthening its competitive position, potentially influencing student decision-making—though direct causal links to shifting demand remain unproven without complementary survey or application trend data.  \nAdmissions teams should monitor source-market sentiment around post-graduation employment prospects, track competitor policy updates (e.g., UK’s Graduate Route extensions), and assess whether their own visa support and career services align with evolving student expectations for long-term mobility.",
       "impact": "Low",
       "sources": [],
       "dests": [
@@ -172,6 +39,65 @@
       "translated": false,
       "origLang": null,
       "relevanceScore": 8,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 3,
+      "title": "UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships",
+      "source": "SCMP (Education)",
+      "color": "#7b241c",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378693/ucl-rules-out-hong-kong-campus-eyes-northern-metropolis-partnerships",
+      "pubDate": "2026-12-19",
+      "summary": "University College London has ruled out establishing a branch campus in Hong Kong and instead plans to deepen existing research partnerships with local institutions. UCL President and Provost Dr Michael Spence stated this preference in an exclusive interview with the South China Morning Post, emphasizing collaboration over physical expansion.",
+      "insight": "UCL’s decision to forgo a Hong Kong campus—while strengthening research ties—may indirectly reflect cautious institutional positioning amid geopolitical sensitivities, potentially influencing Chinese students’ perceptions of UK higher education stability and long-term value, though direct demand shifts remain unproven.  \nAdmissions teams should monitor Chinese student application trends to UK institutions with Hong Kong partnerships, as well as sentiment around academic mobility and post-study work pathways, while reviewing messaging that emphasizes research collaboration and regional connectivity.",
+      "impact": "Medium",
+      "sources": [
+        "China"
+      ],
+      "dests": [],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 7,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 4,
+      "title": "HKU ordered to give clear account over degree recognition row in mainland China",
+      "source": "SCMP (Education)",
+      "color": "#7b241c",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378357/hku-ordered-give-clear-account-over-degree-recognition-row-mainland-china",
+      "pubDate": "2026-12-16",
+      "summary": "Hong Kong’s Education Bureau has ordered the University of Hong Kong (HKU) to provide a clear public explanation and safeguard the welfare of affected students following complaints from graduates of its cross-border master’s programmes that their degrees are not being recognised in mainland China. The directive was issued on Wednesday evening, shortly after HKU announced it was addressing student concerns raised on the Rednote platform regarding degree recognition applications in mainland China.",
+      "insight": "This incident highlights growing sensitivity among Chinese students and families regarding degree recognition and cross-border academic mobility, potentially amplifying demand for programmes with unambiguous mainland China accreditation or stronger articulation pathways—though broader enrolment shifts remain uncertain without further evidence of systemic policy change.  \nAdmissions teams should monitor official announcements from China’s Ministry of Education on foreign degree recognition frameworks and track student sentiment on platforms like Rednote and Xiaohongshu, while reviewing how their own articulation agreements and alumni outcomes in mainland China are communicated to prospective applicants.",
+      "impact": "Low",
+      "sources": [
+        "China"
+      ],
+      "dests": [],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 7,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 5,
+      "title": "Indian green card holders under 26 could face US draft registration: What F-1 and H-1B visa holders should know",
+      "source": "Times of India (Edu)",
+      "color": "#d4820a",
+      "url": "https://timesofindia.indiatimes.com/education/news/indian-green-card-holders-under-26-could-face-us-draft-registration-what-f-1-and-h-1b-visa-holders-should-know/articleshow/136871063.cms",
+      "pubDate": "2026-12-19",
+      "summary": "Starting December 18, 2026, the US will implement automatic Selective Service registration for eligible men aged 18 to 25, including Indian green card holders who obtain lawful permanent resident status before turning 26. F-1 and H-1B visa holders in lawful nonimmigrant status remain exempt, but failure to register when required can negatively impact future naturalization applications, though registration does not equate to military conscription.",
+      "insight": "This news may subtly influence Indian student perceptions of long-term US residency risks, potentially affecting graduate enrollment decisions—especially for male students nearing age 18—but direct demand shifts remain uncertain given the 2026 start date and narrow demographic scope.  \nAdmissions teams should track whether Indian counseling partners or agents begin addressing Selective Service implications in pre-departure briefings, and consider adding neutral, factual FAQs to visa-support resources for affected applicants.",
+      "impact": "Low",
+      "sources": [
+        "India"
+      ],
+      "dests": [
+        "USA"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 7,
       "insightSource": "qwen"
     }
   ]
