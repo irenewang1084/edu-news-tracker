@@ -1,17 +1,59 @@
 {
-  "updated": "2026-12-24T06:58:26Z",
-  "count": 4,
-  "totalFetched": 149,
+  "updated": "2026-12-25T07:10:17Z",
+  "count": 5,
+  "totalFetched": 166,
   "articles": [
     {
       "id": 1,
-      "title": "Mainland Chinese applicants cry foul over HKU’s ‘last-minute’ online admission test",
+      "title": "Chinese students say expanded US visa restriction has left hundreds in limbo",
+      "source": "The PIE News",
+      "color": "#7b341e",
+      "url": "https://thepienews.com/chinese-students-say-expanded-us-visa-restriction-has-left-hundreds-in-limbo/",
+      "pubDate": "2026-12-23",
+      "summary": "Chinese students report being affected by an expanded but unpublished US visa restriction, leaving hundreds in limbo while they wait months for visa decisions. Neither the US government nor the Chinese government has provided clear assistance or official information about the policy.",
+      "insight": "This news signals potential softening in Chinese student demand for US institutions due to prolonged visa uncertainty, though it remains unclear whether affected students will defer, withdraw, or pivot to alternative destinations—making it a possible early indicator of shifting regional preferences rather than a definitive trend.  \nAdmissions teams should monitor application volumes and deposit rates from China across all intake periods, while discreetly gathering intelligence on peer institutions’ visa support services and policy responsiveness to assess emerging competitive differentiators in student support.",
+      "impact": "High",
+      "sources": [
+        "China"
+      ],
+      "dests": [
+        "USA"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 9,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 2,
+      "title": "USCIS has 36,891 pending initial OPT applications: Why Indian graduates could lose months of their 12-month work authorisation while waiting for approval",
+      "source": "Times of India (Edu)",
+      "color": "#d4820a",
+      "url": "https://timesofindia.indiatimes.com/education/news/uscis-has-36891-pending-initial-opt-applications-why-indian-graduates-could-lose-months-of-their-12-month-work-authorisation-while-waiting-for-approval/articleshow/137032157.cms",
+      "pubDate": "2026-12-25",
+      "summary": "As of September 30, 2026, USCIS had 36,891 pending initial post-completion OPT applications. Because applicants cannot begin working until they receive their Employment Authorization Document (EAD), delays in approval can reduce the available 12-month OPT work period, particularly affecting Indian graduates.",
+      "insight": "This backlog signals growing operational strain in US work-authorization processing, potentially dampening Indian students’ perceived ROI on US degrees—though direct demand shifts remain unconfirmed pending enrollment and application trend data.  \nAdmissions teams should track OPT approval timelines alongside Indian student visa refusal rates and peer-market work-permit policies, using these as early indicators of shifting preferences rather than immediate triggers for strategy changes.",
+      "impact": "Low",
+      "sources": [
+        "India"
+      ],
+      "dests": [
+        "USA"
+      ],
+      "translated": false,
+      "origLang": null,
+      "relevanceScore": 9,
+      "insightSource": "qwen"
+    },
+    {
+      "id": 3,
+      "title": "‘We are the ones to pay the price’: EdU graduates denied degree recognition on mainland",
       "source": "SCMP (Education)",
       "color": "#7b241c",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3378832/mainland-applicants-cry-foul-over-hkus-last-minute-online-admission-test",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
       "pubDate": "2026-12-21",
-      "summary": "The University of Hong Kong introduced an additional online admission test exclusively for mainland Chinese applicants after receiving a high volume of applications with similar international qualifications this year. Mainland applicants criticized the test as unfair due to its “last-minute” implementation, and HKU confirmed the measure to the South China Morning Post.",
-      "insight": "This incident signals potential volatility in mainland Chinese student sentiment toward non-domestic institutions, possibly reflecting heightened sensitivity to perceived procedural inequity or shifting preferences amid tightening global study options—but direct implications for Western universities remain uncertain without evidence of broader application pattern changes.  \nAdmissions teams should monitor mainland Chinese applicant feedback on fairness, transparency, and timing of selection processes, particularly around new assessments or documentation requirements, while benchmarking against peer institutions’ recent policy adjustments to anticipate possible reputational or yield impacts.",
+      "summary": "Hong Kong education authorities have urged universities to protect students’ interests after graduates of the Education University of Hong Kong’s Leading Innovative Learning Organisations (LILO) master’s programme discovered their degrees are not recognised in mainland China. Approximately 50 mainland students who completed the programme last year were affected, according to a graduate who spoke to the South China Morning Post.",
+      "insight": "This incident may subtly influence mainland Chinese students’ perceptions of degree portability and institutional credibility, particularly for programmes with cross-border academic recognition complexities—though broader demand shifts remain unconfirmed without further evidence of systemic regulatory tightening.  \nAdmissions teams should monitor official mainland accreditation updates for foreign-awarded degrees and assess whether prospective students increasingly prioritise explicit recognition pathways or dual-degree structures when evaluating overseas study options.",
       "impact": "Low",
       "sources": [
         "China"
@@ -23,57 +65,36 @@
       "insightSource": "qwen"
     },
     {
-      "id": 2,
-      "title": "UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships",
-      "source": "SCMP (Education)",
-      "color": "#7b241c",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3378693/ucl-rules-out-hong-kong-campus-eyes-northern-metropolis-partnerships",
-      "pubDate": "2026-12-19",
-      "summary": "University College London has ruled out establishing a branch campus in Hong Kong and instead plans to deepen existing research partnerships with local institutions. UCL President and Provost Dr Michael Spence stated this preference in an exclusive interview with the South China Morning Post, emphasizing collaboration over physical expansion.",
-      "insight": "UCL’s decision to forgo a Hong Kong campus—while strengthening research ties—may indirectly reflect cautious institutional positioning amid geopolitical sensitivities, potentially influencing Chinese students’ perceptions of UK higher education stability and long-term value, though direct demand shifts remain unproven.  \nAdmissions teams should monitor Chinese student application trends to UK institutions with Hong Kong partnerships, as well as sentiment around academic mobility and post-study work pathways, while reviewing messaging that emphasizes research collaboration and regional connectivity.",
-      "impact": "Medium",
+      "id": 4,
+      "title": "Foreign influencers must obtain Thai work permits before livestreaming or risk fines",
+      "source": "VnExpress (EN)",
+      "color": "#d35400",
+      "url": "https://e.vnexpress.net/news/news/foreign-influencers-must-obtain-thai-work-permits-before-livestreaming-or-risk-fines-5160115.html",
+      "pubDate": "2026-12-25",
+      "summary": "Foreign nationals residing in Thailand must obtain a Thai work permit before conducting paid livestreaming activities, such as promoting products, regardless of holding a Non-Immigrant B visa. Failure to secure the required work permit may result in fines.",
+      "insight": "This news signals tightening regulatory scrutiny of informal digital work by foreign nationals in Thailand, which may indirectly influence Southeast Asian students’ perceptions of visa compliance risks abroad—though direct impact on demand for Anglophone universities remains uncertain without evidence of broader regional policy shifts.  \nAdmissions teams should monitor whether similar regulations emerge in other ASEAN countries and assess if Thai student applicants increasingly seek clarity on part-time work rules, especially around social media or freelance activities permitted under student visas.",
+      "impact": "Low",
       "sources": [
-        "China"
+        "Southeast Asia"
       ],
       "dests": [],
       "translated": false,
       "origLang": null,
-      "relevanceScore": 7,
+      "relevanceScore": 8,
       "insightSource": "qwen"
     },
     {
-      "id": 3,
-      "title": "From GMC Guwahati, PGIMER Chandigarh, University of Bombay and Pune University to Nebraska: Three India-educated doctors sweep a US medical school's 2026 academic honours for their contributions to medical education, faculty mentorship and research excellence",
-      "source": "Times of India (Edu)",
-      "color": "#d4820a",
-      "url": "https://timesofindia.indiatimes.com/education/news/from-gmc-guwahati-pgimer-chandigarh-university-of-bombay-and-pune-university-to-nebraska-three-india-educated-doctors-sweep-a-us-medical-schools-2026-academic-honours-for-their-contributions-to-medical-education-faculty-mentorship-and-research-excellence/articleshow/136973769.cms",
+      "id": 5,
+      "title": "Debt, visas and a ticket home: India’s study-abroad graduates return home",
+      "source": "The Hindu (Edu)",
+      "color": "#145a32",
+      "url": "https://www.thehindu.com/education/debt-visas-and-a-ticket-home-indias-study-abroad-graduates-return-home/article71828132.ece",
       "pubDate": "2026-12-23",
-      "summary": "Three India-educated physicians at the University of Nebraska Medical Center—Dr. Dinesh Pradhan, Dr. Subodh Lele, and Dr. Sujata Chaudhari—received the institution’s 2026 faculty awards for excellence in teaching, mentorship, and research, respectively. Their medical education began at Indian institutions including Gauhati Medical College, PGIMER Chandigarh, Seth G.S. Medical College (University of Bombay), and the University of Pune.",
-      "insight": "This news highlights growing recognition of Indian medical graduates in top US academic institutions, potentially reinforcing India’s reputation as a source of high-calibre STEM talent—though it doesn’t directly indicate shifting demand, as faculty success reflects long-term career trajectories rather than current applicant trends.  \nAdmissions teams should monitor whether such visibility correlates with increased Indian student applications to health sciences programmes, and consider spotlighting alumni pathways in outreach—while recognising that visa policy shifts and post-study work opportunities remain stronger demand drivers than isolated faculty achievements.",
+      "summary": "Many Indian students who studied abroad are returning home due to mounting education debt, difficulties in securing post-study work visas, and rising costs of living in host countries. A growing number are accepting jobs in India, often in sectors like IT and finance, despite having initially pursued overseas education for better career prospects.",
+      "insight": "This news signals potential softening in long-term demand from Indian students for post-study work pathways abroad, particularly if debt burdens and visa uncertainties persist—though it remains unclear whether this reflects a structural shift or cyclical adjustment amid global economic and policy volatility.  \nAdmissions teams should monitor Indian student surveys on post-graduation intent, track visa refusal rates and policy changes in key destinations, and assess how domestic job market growth in India influences application decisions—without assuming immediate enrolment impacts.",
       "impact": "Low",
       "sources": [
         "India"
-      ],
-      "dests": [
-        "USA"
-      ],
-      "translated": false,
-      "origLang": null,
-      "relevanceScore": 7,
-      "insightSource": "qwen"
-    },
-    {
-      "id": 4,
-      "title": "Vietnam joins Asian countries attracting more international students",
-      "source": "VnExpress (EN)",
-      "color": "#d35400",
-      "url": "https://e.vnexpress.net/news/news/education/vietnam-joins-asian-countries-attracting-more-international-students-5159445.html",
-      "pubDate": "2026-12-24",
-      "summary": "Vietnam is joining other Asian countries in expanding its international education offerings to attract more international students. This shift is occurring as traditional study destinations tighten their visa and immigration policies, prompting students to seek academic opportunities, career prospects, and cultural experiences elsewhere.",
-      "insight": "Vietnam’s push to attract more international students—particularly from Southeast Asia—signals growing regional competition for mobile learners, though its immediate impact on Western enrolments remains uncertain given differing academic reputations, cost structures, and destination preferences.  \nAdmissions teams should monitor Vietnamese university partnerships, scholarship expansions, and student sentiment shifts in key Southeast Asian markets, especially among undergraduates weighing shorter, lower-cost regional options versus traditional Anglophone destinations.",
-      "impact": "Low",
-      "sources": [
-        "Southeast Asia"
       ],
       "dests": [],
       "translated": false,
